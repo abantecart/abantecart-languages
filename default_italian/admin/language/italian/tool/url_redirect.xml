@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Reindirizzamenti]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Sorgente]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Azione]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Stato]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Visualizzazioni]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Ultimo accesso]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Aggiungi reindirizzamento]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Modifica reindirizzamento]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Operazione riuscita: il reindirizzamento è stato salvato!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[dominio di provenienza o IP del visitatore]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Esatto: percorso o parola chiave SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefisso: il percorso inizia con una sorgente (il resto del percorso viene aggiunto alla destinazione)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Espressione regolare: usa $1, $2 ... nella destinazione]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Query: la richiesta contiene tutti i parametri di origine]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Spostato definitivamente]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Trovato (temporaneo)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Accesso negato]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Non trovato]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Non più disponibile]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Stato]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Tipo di corrispondenza]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Sorgente<span class="help">Facoltativo quando è impostato l'host sorgente (la regola si applica quindi a qualsiasi URL). Percorso senza dominio (/old-product), parola chiave SEO (old-product), stringa di query (rt=product/product&product_id=12) o espressione regolare senza delimitatori (^/old/(.*)$). Un'espressione regolare con un punto interrogativo preceduto da una barra rovesciata viene verificata sul percorso con la stringa di query: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Host di origine<span class="help">Dominio del referer HTTP (il sito da cui proviene il visitatore) o indirizzo IP del visitatore. Lasciare vuoto per applicare la regola a qualsiasi visitatore. Obbligatorio se Origine e Intestazioni HTTP di origine sono vuoti.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Intestazioni HTTP di origine<span class="help">Intestazioni della richiesta del visitatore in formato HTTP, una per riga: <i>User-Agent: Googlebot</i>. La regola si applica quando TUTTE le intestazioni elencate sono presenti nella richiesta e contengono il testo indicato (senza distinzione tra maiuscole e minuscole). Senza un valore (<i>Accept-Language:</i>) viene verificata solo la presenza dell’intestazione.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Le intestazioni HTTP di origine devono essere nel formato HTTP "Nome: valore", una intestazione per riga, fino a un totale di 2048 caratteri!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Azione]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Destinazione<span class="help">URL relativo (/new-product) o assoluto (https://example.com/new-product). Obbligatorio per 301 e 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Mantieni la stringa di query<span class="help">Aggiungi la stringa di query originale all’URL di destinazione.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Priorità<span class="help">Le regole vengono verificate dal valore più basso a quello più alto. Viene applicata la prima regola corrispondente.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Commento]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Clic visualizzazioni]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Ultimo colpo]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Attenzione: Non hai il permesso di modificare i reindirizzamenti!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Reindirizzamento non trovato.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Compila la sorgente, l'host della sorgente o le intestazioni HTTP della sorgente. La sorgente non deve superare i 2048 caratteri!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[La sorgente non è un'espressione regolare valida!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[L’origine deve essere una stringa di query, ad esempio, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Esiste già una regola con la stessa origine, lo stesso host di origine e lo stesso tipo di corrispondenza.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Tipo di corrispondenza sconosciuto!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Azione sconosciuta!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[La destinazione è obbligatoria per i reindirizzamenti 301 e 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[La destinazione non deve superare i 2048 caratteri!]]></value>
+	</definition>
+</definitions>

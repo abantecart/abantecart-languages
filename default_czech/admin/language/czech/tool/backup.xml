@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <definitions>
 	<definition>
 		<key>heading_title</key>
@@ -47,6 +47,14 @@
 	<definition>
 		<key>error_permission</key>
 		<value><![CDATA[Varování: Nemáte oprávnění upravovat zálohy!]]></value>
+	</definition>
+	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Upozornění: Databázi ze souboru SQL mohou obnovit pouze uživatelé skupiny Nejvyšší správce!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Varování: Soubor SQL obsahuje zakázané nebo nepodporované příkazy. Nic nebylo obnoveno. Jsou přijímány pouze výpisy se strukturou tabulek a daty (záloha AbanteCart, mysqldump, phpMyAdmin). Podrobnosti:]]></value>
 	</definition>
 	<definition>
 		<key>error_nothing_to_do</key>

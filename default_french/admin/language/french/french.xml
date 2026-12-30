@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Aucun résultat trouvé.]]></value>
+		<value><![CDATA[Aucun résultat n’a été trouvé.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Vider le journal]]></value>
+		<value><![CDATA[Effacer]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Attention : Impossible d’écrire le fichier sur le disque !]]></value>
+		<value><![CDATA[Avertissement : échec de l’écriture du fichier sur le disque !]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -558,6 +558,10 @@ Délier]]></value>
 		<value><![CDATA[Cliquez pour parcourir le fichier]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Fichier "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} Ko (voir les directives PHP upload_max_filesize et post_max_size).]]></value>
+	</definition>
+	<definition>
 		<key>text_browse</key>
 		<value><![CDATA[Parcourir]]></value>
 	</definition>
@@ -567,7 +571,7 @@ Délier]]></value>
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[Mot-clé SEO <a target="_blank" href="%s">"%s"</a> existe déjà !]]></value>
+		<value><![CDATA[Le mot-clé SEO <a target="_blank" href="%s">"%s"</a> existe déjà !]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -655,7 +659,7 @@ Délier]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Commencez à taper pour rechercher et sélectionner le résultat]]></value>
+		<value><![CDATA[Commencez à saisir (nom, modèle, SKU, etc.) pour rechercher et sélectionner le résultat.]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@ Délier]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Copiez et collez ceci dans votre code HTML là où vous souhaitez vendre.]]></value>
+		<value><![CDATA[Copiez et collez ceci dans votre code HTML à l’endroit où vous souhaitez vendre]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Copiez et collez cette URL sur un autre site où vous souhaitez vendre.]]></value>
+		<value><![CDATA[Copiez et collez cette URL dans un autre site où vous souhaitez vendre.]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@ Délier]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Les extensions suivantes <br> %s <br> comprennent des pages ou des mises en page qui ne sont pas présentes dans le modèle sélectionné. Pour inclure les fonctionnalités de ces extensions, vous devrez réinstaller les extensions après avoir activé le nouveau modèle. Si la réinstallation ne suffit pas, contactez les développeurs d’origine des extensions ci-dessus pour obtenir de l’aide.]]></value>
+		<value><![CDATA[Les extensions suivantes <br> %s <br> incluent des pages ou des mises en page qui ne sont pas présentes dans le modèle sélectionné. Pour inclure les fonctionnalités de ces extensions, vous devrez les réinstaller après avoir activé un nouveau modèle. Si la réinstallation ne résout pas le problème, contactez les développeurs d’origine des extensions ci-dessus pour obtenir de l’aide.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@ Délier]]></value>
 		<value><![CDATA[-Sélectionnez une marque-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Sélectionner le fournisseur-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Avancé]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[Alias d’URL]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Redirections]]></value>
 	</definition>
 </definitions>

@@ -49,6 +49,14 @@
 		<value><![CDATA[Attention : Vous n’avez pas l’autorisation de modifier les sauvegardes !]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Avertissement : Seuls les utilisateurs du groupe des administrateurs principaux peuvent restaurer la base de données à partir d’un fichier SQL !]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Avertissement : Le fichier SQL contient des instructions interdites ou non prises en charge. Rien n’a été restauré. Seuls les fichiers de sauvegarde contenant la structure des tables et les données sont acceptés (sauvegarde AbanteCart, mysqldump, phpMyAdmin). Détails :]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Attention : Veuillez définir ce que vous souhaitez sauvegarder ou importer !]]></value>
 	</definition>

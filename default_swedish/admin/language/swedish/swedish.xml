@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Inga resultat hittades.]]></value>
+		<value><![CDATA[Inget resultat hittades.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Rensa logg]]></value>
+		<value><![CDATA[Rensa]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Varning: Kunde inte skriva fil till disk!]]></value>
+		<value><![CDATA[Varning: Det gick inte att skriva filen till disken!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -500,7 +500,7 @@ Radera]]></value>
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Klicka på bilden för att ändra den]]></value>
+		<value><![CDATA[Klicka på bilden för att ändra den.]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -512,7 +512,7 @@ Radera]]></value>
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Vänligen bekräfta borttagning]]></value>
+		<value><![CDATA[Bekräfta borttagning]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -556,7 +556,11 @@ Radera]]></value>
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Klicka för att bläddra i filen]]></value>
+		<value><![CDATA[Klicka för att bläddra efter filen]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Fil "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (se php-direktiven upload_max_filesize och post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -656,7 +660,7 @@ Radera]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Börja skriva (name, model, sku, etc.) för att söka och välja resultat]]></value>
+		<value><![CDATA[Börja skriva (namn, modell, SKU osv.) för att söka efter och välja resultatet]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -684,11 +688,11 @@ Radera]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Kopiera och klistra in det här i din HTML-kod där du vill sälja]]></value>
+		<value><![CDATA[Kopiera och klistra in detta i din HTML-kod där du vill sälja]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Kopiera och klistra in denna URL på din andra webbplats där du vill sälja]]></value>
+		<value><![CDATA[Kopiera och klistra in denna URL på en annan webbplats där du vill sälja]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -772,7 +776,7 @@ Radera]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Följande tillägg <br> %s <br> innehåller sidor eller layouter som inte finns i den valda mallen. För att inkludera funktioner från dessa tillägg måste du installera om tilläggen efter att du aktiverat den nya mallen. Om ominstallationen inte hjälper, kontakta de ursprungliga utvecklarna av ovanstående tillägg för hjälp.]]></value>
+		<value><![CDATA[Följande tillägg <br> %s <br> innehåller sidor eller layouter som inte finns i den valda mallen. För att inkludera funktioner från dessa tillägg måste du installera om tilläggen efter att du har aktiverat en ny mall. Om ominstallationen inte hjälper kontaktar du de ursprungliga utvecklarna av tilläggen ovan för att få hjälp.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -795,7 +799,23 @@ Radera]]></value>
 		<value><![CDATA[-Välj märke-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Välj leverantör-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Avancerad]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL-aliaser]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Omdirigeringar]]></value>
 	</definition>
 </definitions>

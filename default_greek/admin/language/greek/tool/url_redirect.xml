@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Ανακατευθύνσεις]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Πηγή]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Ενέργεια]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Κατάσταση]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Επισκέψεις]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Τελευταίο χτύπημα]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Προσθήκη ανακατεύθυνσης]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Επεξεργασία ανακατεύθυνσης]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Επιτυχία: Η ανακατεύθυνση αποθηκεύτηκε!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[τομέας παραπομπής ή IP επισκέπτη]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Ακριβές: διαδρομή ή λέξη-κλειδί SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Πρόθεμα: η διαδρομή ξεκινά με μια πηγή (το υπόλοιπο της διαδρομής προστίθεται στον προορισμό)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Κανονική έκφραση: χρησιμοποιήστε $1, $2 ... στο πεδίο-στόχο]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Ερώτημα: το αίτημα περιέχει όλες τις παραμέτρους προέλευσης]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Μετακινήθηκε μόνιμα]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Βρέθηκε (προσωρινά)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Απαγορεύεται]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Δεν βρέθηκε]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Έχει αποσυρθεί]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Κατάσταση]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Τύπος αντιστοίχισης]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Πηγή<span class="help">Προαιρετικό όταν έχει οριστεί ο κεντρικός υπολογιστής προέλευσης (ο κανόνας τότε εφαρμόζεται σε οποιοδήποτε URL). Διαδρομή χωρίς τομέα (/old-product), λέξη-κλειδί SEO (old-product), συμβολοσειρά ερωτήματος (rt=product/product&product_id=12) ή κανονική έκφραση χωρίς οριοθέτες (^/old/(.*)$). Μια κανονική έκφραση με διαφυγμένο ερωτηματικό ελέγχεται ως προς τη διαδρομή μαζί με τη συμβολοσειρά ερωτήματος: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Πηγαίος κεντρικός υπολογιστής<span class="help">Τομέας του HTTP referer (ο ιστότοπος από τον οποίο προήλθε ο επισκέπτης) ή διεύθυνση IP του επισκέπτη. Αφήστε κενό για να εφαρμόσετε τον κανόνα σε οποιονδήποτε επισκέπτη. Απαιτείται αν τα πεδία Source και Source HTTP Headers είναι κενά.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Πηγαίες κεφαλίδες HTTP<span class="help">Κεφαλίδες αιτήματος επισκέπτη σε μορφή HTTP, μία ανά γραμμή: <i>User-Agent: Googlebot</i>. Ο κανόνας εφαρμόζεται όταν ΟΛΕΣ οι αναγραφόμενες κεφαλίδες υπάρχουν στο αίτημα και περιέχουν το δεδομένο κείμενο (χωρίς διάκριση πεζών-κεφαλαίων). Χωρίς τιμή (<i>Accept-Language:</i>) ελέγχεται μόνο η παρουσία της κεφαλίδας.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Οι κεφαλίδες HTTP προέλευσης πρέπει να έχουν τη μορφή HTTP «Όνομα: τιμή», μία κεφαλίδα ανά γραμμή, έως 2048 χαρακτήρες συνολικά!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Ενέργεια]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Προορισμός<span class="help">Σχετική (/new-product) ή απόλυτη (https://example.com/new-product) διεύθυνση URL. Απαιτείται για 301 και 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Διατήρηση συμβολοσειράς ερωτήματος<span class="help">Προσθήκη της αρχικής συμβολοσειράς ερωτήματος στη διεύθυνση URL προορισμού.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Προτεραιότητα<span class="help">Οι κανόνες ελέγχονται από τη χαμηλότερη προς την υψηλότερη τιμή. Εφαρμόζεται ο πρώτος κανόνας που ταιριάζει.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Σχόλιο]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Επισκέψεις]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Τελευταίο χτύπημα]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Προειδοποίηση: Δεν έχετε άδεια να τροποποιήσετε τις ανακατευθύνσεις!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Η ανακατεύθυνση δεν βρέθηκε.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Συμπληρώστε την Πηγή, τον Κεντρικό Υπολογιστή Πηγής ή τις Κεφαλίδες HTTP Πηγής. Η Πηγή δεν πρέπει να υπερβαίνει τους 2048 χαρακτήρες!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Η πηγή δεν είναι έγκυρη κανονική έκφραση!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Η πηγή πρέπει να είναι συμβολοσειρά ερωτήματος, για παράδειγμα, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Υπάρχει ήδη ένας κανόνας με την ίδια πηγή, κεντρικό υπολογιστή πηγής και τύπο αντιστοίχισης.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Άγνωστος τύπος αντιστοίχισης!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Άγνωστη ενέργεια!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Ο προορισμός είναι υποχρεωτικός για τις ανακατευθύνσεις 301 και 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Ο στόχος δεν πρέπει να υπερβαίνει τους 2048 χαρακτήρες!]]></value>
+	</definition>
+</definitions>

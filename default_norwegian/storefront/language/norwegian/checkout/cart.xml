@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Ordredelsummen din overskrider det maksimalt tillatte beløpet på %s per bestilling. Vennligst fjern noen varer fra handlekurven din!]]></value>
+		<value><![CDATA[Delsummen for bestillingen overstiger det maksimale antallet på %s som er tillatt per bestilling. Fjern noen varer fra handlekurven din!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -111,6 +111,10 @@
 	<definition>
 		<key>error_file_extension</key>
 		<value><![CDATA[Bare filer med filendelse(r) %s er tillatt!]]></value>
+	</definition>
+	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Listen over tillatte filtyper er tom!]]></value>
 	</definition>
 	<definition>
 		<key>error_min_file_size</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Den tillatte produktmengden er under minimumskravet. Mengden ble satt til minste tillatte mengde.]]></value>
+		<value><![CDATA[Tillatt antall for produktet er lavere enn minimumskravet. Antallet ble satt til minimumsantallet.]]></value>
 	</definition>
 </definitions>

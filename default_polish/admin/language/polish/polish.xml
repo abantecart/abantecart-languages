@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Nie znaleziono wyników.]]></value>
+		<value><![CDATA[Nie znaleziono żadnego wyniku.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Wyczyść dziennik]]></value>
+		<value><![CDATA[Wyczyść]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Ostrzeżenie: nie udało się zapisać pliku na dysku!]]></value>
+		<value><![CDATA[Ostrzeżenie: Nie udało się zapisać pliku na dysku!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -499,7 +499,7 @@ Odłącz]]></value>
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Kliknij obraz, aby go zmienić]]></value>
+		<value><![CDATA[Kliknij obraz, aby go zmienić.]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -555,7 +555,11 @@ Odłącz]]></value>
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Kliknij, aby wybrać plik]]></value>
+		<value><![CDATA[Kliknij, aby przeglądać plik]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Plik „{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (zobacz dyrektywy PHP upload_max_filesize i post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -655,7 +659,7 @@ Odłącz]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Zacznij wpisywać (nazwę, model, SKU itp.), aby wyszukać i wybrać wynik]]></value>
+		<value><![CDATA[Zacznij wpisywać (nazwę, model, SKU itp.), aby wyszukać i wybrać wynik.]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@ Odłącz]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Skopiuj i wklej to do swojego kodu HTML w miejscu, w którym chcesz sprzedawać]]></value>
+		<value><![CDATA[Skopiuj i wklej to do kodu HTML w miejscu, w którym chcesz sprzedawać]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Skopiuj i wklej ten URL na innej swojej stronie, na której chciałbyś sprzedawać.]]></value>
+		<value><![CDATA[Skopiuj i wklej ten adres URL na innej stronie, na której chcesz sprzedawać]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@ Odłącz]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Poniższe rozszerzenia <br> %s <br> zawierają strony lub układy, które nie są obecne w wybranym szablonie. Aby uwzględnić funkcje z tych rozszerzeń, musisz ponownie zainstalować rozszerzenia po włączeniu nowego szablonu. Jeśli ponowna instalacja nie pomoże, skontaktuj się z oryginalnymi deweloperami powyższych rozszerzeń w celu uzyskania pomocy.]]></value>
+		<value><![CDATA[Następujące rozszerzenia <br> %s <br> zawierają strony lub układy, których nie ma w wybranym szablonie. Aby korzystać z funkcji tych rozszerzeń, należy je ponownie zainstalować po włączeniu nowego szablonu. Jeśli ponowna instalacja nie pomoże, skontaktuj się z oryginalnymi twórcami wymienionych wyżej rozszerzeń.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@ Odłącz]]></value>
 		<value><![CDATA[- Wybierz markę -]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Wybierz dostawcę-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Zaawansowany]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[Aliasy URL-i]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Przekierowania]]></value>
 	</definition>
 </definitions>

@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <definitions>
 	<definition>
 		<key>code</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Vymazat protokol]]></value>
+		<value><![CDATA[Vyčistit]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Varování: Nepodařilo se zapsat soubor na disk!]]></value>
+		<value><![CDATA[Upozornění: Soubor se nepodařilo zapsat na disk!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -498,7 +498,7 @@
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Klikněte na obrázek pro jeho změnu.]]></value>
+		<value><![CDATA[Kliknutím na obrázek jej změníte.]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -510,7 +510,7 @@
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Prosím, potvrďte smazání]]></value>
+		<value><![CDATA[Potvrďte prosím odstranění]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -554,7 +554,11 @@
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Klikněte pro výběr souboru]]></value>
+		<value><![CDATA[Kliknutím vyberte soubor]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Soubor „{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (viz direktivy PHP upload_max_filesize a post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -654,7 +658,7 @@
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Začněte psát, abyste mohli vyhledat a vybrat výsledek.]]></value>
+		<value><![CDATA[Začněte psát (název, model, SKU atd.), abyste vyhledali a vybrali výsledek.]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -682,11 +686,11 @@
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Zkopírujte a vložte toto do svého HTML-kódu tam, kde chcete prodávat.]]></value>
+		<value><![CDATA[Zkopírujte a vložte toto do kódu HTML na místo, kde chcete prodávat.]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Zkopírujte a vložte tuto adresu URL na svůj další web, kde chcete prodávat]]></value>
+		<value><![CDATA[Zkopírujte a vložte tuto URL na jiný web, kde chcete prodávat]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -770,7 +774,7 @@
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Následující rozšíření <br> %s <br> obsahují stránky nebo rozvržení, která se nenacházejí ve vybrané šabloně. Pro přidání funkcí z těchto rozšíření budete muset po povolení nové šablony přeinstalovat rozšíření. Pokud přeinstalace nepomůže, kontaktujte původní vývojáře výše uvedených rozšíření pro pomoc.]]></value>
+		<value><![CDATA[Následující rozšíření <br> %s <br> obsahují stránky nebo rozvržení, které nejsou součástí vybrané šablony. Chcete-li využívat funkce těchto rozšíření, budete je muset po aktivaci nové šablony znovu nainstalovat. Pokud opětovná instalace nepomůže, obraťte se s žádostí o pomoc na původní vývojáře výše uvedených rozšíření.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -793,7 +797,23 @@
 		<value><![CDATA[-Vyberte značku-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Vyberte dodavatele-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Pokročilé]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL aliasy]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Přesměrování]]></value>
 	</definition>
 </definitions>

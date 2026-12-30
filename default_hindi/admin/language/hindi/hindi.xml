@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[लॉग साफ़ करें]]></value>
+		<value><![CDATA[साफ़ કરો]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[चेतावनी: डिस्क पर फ़ाइल लिखने में विफल!]]></value>
+		<value><![CDATA[चेतावनी: फ़ाइल को डिस्क पर लिखने में विफल!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -499,7 +499,7 @@
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[इसे बदलने के लिए छवि पर क्लिक करें।]]></value>
+		<value><![CDATA[इसे बदलने के लिए छवि पर क्लिक करें]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -556,6 +556,10 @@
 	<definition>
 		<key>text_click_browse_file</key>
 		<value><![CDATA[फ़ाइल ब्राउज़ करने के लिए क्लिक करें]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[फ़ाइल "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (php निर्देश upload_max_filesize और post_max_size देखें)।]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -655,7 +659,7 @@
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[परिणाम खोजने और चुनने के लिए टाइप करना शुरू करें (name, model, sku, etc.)]]></value>
+		<value><![CDATA[परिणाम खोजने और चुनने के लिए टाइप करना शुरू करें (नाम, मॉडल, SKU, आदि)]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[इसे अपने HTML-कोड में उस जगह कॉपी और पेस्ट करें जहाँ आप बेचना चाहेंगे।]]></value>
+		<value><![CDATA[इसे अपने HTML कोड में कॉपी और पेस्ट करें, जहाँ आप बेचना चाहते हैं]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[जिस अन्य साइट पर आप बेचना चाहते हैं, वहां इस URL को कॉपी और पेस्ट करें।]]></value>
+		<value><![CDATA[इस URL को अपनी किसी अन्य साइट में कॉपी और पेस्ट करें, जहाँ आप बेचना चाहते हैं]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[निम्नलिखित एक्सटेंशन्स <br> %s <br> में ऐसे पेज या लेआउट शामिल हैं जो चयनित टेम्प्लेट में मौजूद नहीं हैं। इन एक्सटेंशन्स की सुविधाएँ शामिल करने के लिए आपको नया टेम्प्लेट सक्षम करने के बाद एक्सटेंशन्स को पुनः इंस्टॉल करना होगा। यदि पुनः इंस्टॉल करने से मदद नहीं मिलती है, तो सहायता के लिए उपरोक्त एक्सटेंशन्स के मूल डेवलपर्स से संपर्क करें।]]></value>
+		<value><![CDATA[निम्नलिखित एक्सटेंशन <br> %s <br> में ऐसे पृष्ठ या लेआउट शामिल हैं जो चयनित टेम्पलेट में मौजूद नहीं हैं। इन एक्सटेंशन की सुविधाएँ शामिल करने के लिए, नया टेम्पलेट सक्षम करने के बाद आपको एक्सटेंशन फिर से इंस्टॉल करने होंगे। यदि फिर से इंस्टॉल करने से मदद न मिले, तो सहायता के लिए उपरोक्त एक्सटेंशन के मूल डेवलपर्स से संपर्क करें।]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@
 		<value><![CDATA[-ब्रांड चुनें-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-आपूर्तिकर्ता चुनें-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[उन्नत]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[एसईओ]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL उपनाम]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[रीडायरेक्ट्स]]></value>
 	</definition>
 </definitions>

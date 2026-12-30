@@ -49,6 +49,14 @@
 		<value><![CDATA[Figyelem: Önnek nincs jogosultsága a biztonsági mentések módosítására!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Figyelmeztetés: Csak a Top Administrator csoport felhasználói állíthatják vissza az adatbázist SQL-fájlból!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Figyelmeztetés: Az SQL-fájl tiltott vagy nem támogatott utasításokat tartalmaz. Semmi sem lett visszaállítva. Csak táblastruktúrát és adatokat tartalmazó dumpok fogadhatók el (AbanteCart biztonsági mentés, mysqldump, phpMyAdmin). Részletek:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Figyelmeztetés: Kérjük, adja meg, mit szeretne menteni vagy importálni!]]></value>
 	</definition>

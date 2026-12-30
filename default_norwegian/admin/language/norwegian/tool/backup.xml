@@ -49,6 +49,14 @@
 		<value><![CDATA[Advarsel: Du har ikke tillatelse til å endre sikkerhetskopier!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Advarsel: Bare brukere i gruppen Top Administrator kan gjenopprette databasen fra en SQL-fil!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Advarsel: SQL-filen inneholder forbudte eller ikke støttede setninger. Ingenting ble gjenopprettet. Bare dumper med tabellstruktur og data godtas (AbanteCart-sikkerhetskopi, mysqldump, phpMyAdmin). Detaljer:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Advarsel: Vennligst angi hva du vil sikkerhetskopiere eller importere!]]></value>
 	</definition>

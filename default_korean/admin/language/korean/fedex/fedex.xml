@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[페덱스]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[배송]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[성공: 배송 FEDEX를 수정했습니다!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[FedEx API 키:<br /><span class="help">선택한 환경의 API 키를 입력하십시오.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[FedEx 비밀 키:<br /><span class="help">선택한 환경의 비밀 키를 입력하세요.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[계정 번호:<br /><span class="help">FedEx에서 발급한 계정 번호를 입력하세요. 필수 항목입니다.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[주소:<br /><span class="help">배송 출발지 주소입니다.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[도시:<br /><span class="help">배송 출발 도시.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[주/도:<br /><span class="help">주 또는 도에서 배송(두 글자). 미국 및 캐나다에서는 필수입니다.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[우편번호:<br /><span class="help">배송 출발지 우편번호.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[국가:<br /><span class="help">국가에서 배송(두 글자).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[견적 유형:<br /><span class="help">주거용 또는 상업용 배송 견적.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[주거용]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[상업용]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[추가 요금:<br /><span class="help">FedEx 견적에 적용되는 추가 요금.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[페덱스 퍼스트 오버나이트]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[페덱스 익일 우선 배송]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[페덱스 익일 표준 서비스]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[페덱스 2일 서비스]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX 익스프레스 세이버]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX 지상 배송 / 자택 배송]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[경고: 배송 FEDEX를 수정할 권한이 없습니다!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[<a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">FedEx 개발자 포털</a>에서 요금 및 운송 시간 API에 액세스할 수 있는 프로젝트를 만드세요. 선택한 샌드박스 또는 프로덕션 환경의 API 키, 비밀 키 및 계정 번호를 사용하세요. 단계별 설정 방법은 확장 프로그램 도움말을 참조하세요.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[테스트 모드:<br /><span class="help">실제 또는 테스트 게이트웨이 서버를 사용하시겠습니까?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[네]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[아니요]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[연결 테스트:<span class="help">입력한 API 자격 증명이 올바른지 테스트할 수 있습니다.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[테스트]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[연결에 성공했으며 API 자격 증명이 올바르게 구성되었습니다.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[오류! 확장 기능이 켜져 있는지 확인하세요.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[세금 클래스:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- 없음 ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[위치:<br /><span class="help">선택한 위치의 주소에 대해서만 FedEx를 표시합니다.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[모든 위치]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[정렬 순서:]]></value>
+	</definition>
+</definitions>

@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[נקה יומן]]></value>
+		<value><![CDATA[נקה]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[אזהרה: כשל בכתיבת הקובץ לדיסק!]]></value>
+		<value><![CDATA[אזהרה: כתיבת הקובץ לדיסק נכשלה!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -511,7 +511,7 @@
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[אנא אשר את המחיקה]]></value>
+		<value><![CDATA[אנא אשר מחיקה]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -558,6 +558,10 @@
 		<value><![CDATA[לחץ כדי לעיין בקובץ]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[קובץ "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (ראו את הנחיות PHP‏ upload_max_filesize ו-post_max_size).]]></value>
+	</definition>
+	<definition>
 		<key>text_browse</key>
 		<value><![CDATA[דפדף]]></value>
 	</definition>
@@ -567,7 +571,7 @@
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[מילת המפתח SEO <a target="_blank" href="%s">"%s"</a> כבר קיימת!]]></value>
+		<value><![CDATA[מילת המפתח לקידום אתרים <a target="_blank" href="%s">"%s"</a> כבר קיימת!]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -655,7 +659,7 @@
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[התחל להקליד (שם, דגם, מק"ט וכו') כדי לחפש ולבחור את התוצאה]]></value>
+		<value><![CDATA[התחילו להקליד (שם, דגם, מק״ט וכו׳) כדי לחפש ולבחור את התוצאה]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[העתק והדבק זאת לתוך קוד ה-HTML שלך במקום שבו תרצה למכור]]></value>
+		<value><![CDATA[העתק והדבק זאת בקוד ה-HTML שלך במקום שבו תרצה למכור]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[העתק והדבק את כתובת ה-URL הזו באתר נוסף שבו תרצה למכור]]></value>
+		<value><![CDATA[העתק והדבק את כתובת האתר הזו באתר אחר שבו תרצה למכור]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[התוספים הבאים <br> %s <br> כוללים דפים או פריסות שאינן קיימות בתבנית שנבחרה. כדי לכלול תכונות מהתוספים הללו תצטרך להתקין מחדש את התוספים לאחר שתפעיל את התבנית החדשה. אם ההתקנה המחודשת לא עוזרת, פנה למפתחי המקור של התוספים שלעיל לקבלת עזרה.]]></value>
+		<value><![CDATA[התוספים הבאים <br> %s <br> כוללים דפים או פריסות שאינם קיימים בתבנית שנבחרה. כדי לכלול תכונות מהתוספים האלה, יהיה עליכם להתקין מחדש את התוספים לאחר הפעלת תבנית חדשה. אם ההתקנה מחדש לא תעזור, פנו למפתחים המקוריים של התוספים שלעיל לקבלת עזרה.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@
 		<value><![CDATA[-בחר מותג-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-בחירת ספק-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[מתקדם]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[קידום אתרים (SEO)]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[כינויים של כתובות URL]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[הפניות מחדש]]></value>
 	</definition>
 </definitions>

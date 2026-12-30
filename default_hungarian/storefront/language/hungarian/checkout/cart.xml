@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Az Ön rendelésének részösszege meghaladja a rendelésenként engedélyezett maximális %s összeget. Kérjük, távolítson el néhány tételt a kosarából!]]></value>
+		<value><![CDATA[A rendelés részösszege meghaladja a rendelésenként engedélyezett %s maximális mennyiségét. Kérjük, távolítson el néhány tételt a kosarából!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Csak %s kiterjesztésű fájlok engedélyezettek!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Az engedélyezett fájlkiterjesztések listája üres!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[A feltöltéshez szükséges minimális fájlméret %s Kb.]]></value>
+		<value><![CDATA[A feltöltéshez szükséges minimális fájlméret: %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[A feltöltés maximális fájlmérete %s Kb.]]></value>
+		<value><![CDATA[A feltölthető fájl maximális mérete %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[A megengedett termékmennyiség a szükséges minimumnál kevesebb. A mennyiség a minimális értékre lett beállítva.]]></value>
+		<value><![CDATA[A megengedett termékmennyiség a szükséges minimum alatt van. A mennyiség a minimális értékre lett állítva.]]></value>
 	</definition>
 </definitions>

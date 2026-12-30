@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Kwota częściowa Twojego zamówienia przekracza maksymalną kwotę %s dozwoloną w jednym zamówieniu. Usuń niektóre produkty z koszyka!]]></value>
+		<value><![CDATA[Wartość sumy częściowej zamówienia przekracza maksymalną liczbę %s dozwoloną w jednym zamówieniu. Usuń niektóre produkty z koszyka!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,8 +113,12 @@
 		<value><![CDATA[Tylko pliki z rozszerzeniem(ami) %s są dozwolone!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Lista dozwolonych rozszerzeń plików jest pusta!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[Minimalny rozmiar pliku do przesłania to %s Kb.]]></value>
+		<value><![CDATA[Minimalny rozmiar pliku do przesłania wynosi %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Dozwolona ilość produktu jest poniżej wymaganego minimum. Ilość została ustawiona na wartość minimalną.]]></value>
+		<value><![CDATA[Dozwolona ilość produktu jest mniejsza niż wymagana wartość minimalna. Ilość została ustawiona na wartość minimalną.]]></value>
 	</definition>
 </definitions>

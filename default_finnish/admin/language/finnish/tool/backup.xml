@@ -49,6 +49,14 @@
 		<value><![CDATA[Varoitus: sinulla ei ole oikeuksia muokata varmuuskopioita!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Varoitus: Vain Ylläpitäjien yläryhmän käyttäjät voivat palauttaa tietokannan SQL-tiedostosta!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Varoitus: SQL-tiedosto sisältää kiellettyjä tai tukemattomia lauseita. Mitään ei palautettu. Vain taulujen rakenteita ja tietoja sisältävät vedokset hyväksytään (AbanteCart-varmuuskopio, mysqldump, phpMyAdmin). Lisätiedot:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Varoitus: Määritä, mitä haluat varmuuskopioida tai tuoda!]]></value>
 	</definition>

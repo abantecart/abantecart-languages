@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Kein Ergebnis gefunden.]]></value>
+		<value><![CDATA[Es wurde kein Ergebnis gefunden.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Protokoll leeren]]></value>
+		<value><![CDATA[Leeren]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -511,7 +511,7 @@ Verknüpfung aufheben]]></value>
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Bitte bestätigen Sie die Löschung]]></value>
+		<value><![CDATA[Bitte das Löschen bestätigen]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -555,7 +555,11 @@ Verknüpfung aufheben]]></value>
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Klicken Sie, um eine Datei auszuwählen.]]></value>
+		<value><![CDATA[Klicken, um die Datei auszuwählen]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Datei "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (siehe PHP-Direktiven upload_max_filesize und post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -567,7 +571,7 @@ Verknüpfung aufheben]]></value>
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[SEO-Schlüsselwort <a target="_blank" href="%s">"%s"</a> existiert bereits!]]></value>
+		<value><![CDATA[Der SEO-Schlüsselbegriff <a target="_blank" href="%s">"%s"</a> existiert bereits!]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -655,7 +659,7 @@ Verknüpfung aufheben]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Geben Sie (Name, Modell, SKU usw.) ein, um ein Ergebnis zu suchen und auszuwählen.]]></value>
+		<value><![CDATA[Beginnen Sie mit der Eingabe (Name, Modell, Artikelnummer usw.), um zu suchen und das Ergebnis auszuwählen.]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,7 +687,7 @@ Verknüpfung aufheben]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Sopy und fügen Sie dies in Ihren HTML-Code ein, wo Sie verkaufen möchten.]]></value>
+		<value><![CDATA[Kopieren Sie dies und fügen Sie es in Ihren HTML-Code ein, wo Sie verkaufen möchten.]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
@@ -771,7 +775,7 @@ Verknüpfung aufheben]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Die folgenden Erweiterungen <br> %s <br> enthalten Seiten oder Layouts, die in der ausgewählten Vorlage nicht vorhanden sind. Um Funktionen aus diesen Erweiterungen einzubinden, müssen Sie die Erweiterungen neu installieren, nachdem Sie die neue Vorlage aktiviert haben. Wenn die Neuinstallation nicht hilft, wenden Sie sich für Hilfe an die ursprünglichen Entwickler der oben genannten Erweiterungen.]]></value>
+		<value><![CDATA[Die folgenden Erweiterungen <br> %s <br> enthalten Seiten oder Layouts, die in der ausgewählten Vorlage nicht vorhanden sind. Um Funktionen dieser Erweiterungen einzubinden, müssen Sie die Erweiterungen nach dem Aktivieren einer neuen Vorlage neu installieren. Wenn die Neuinstallation nicht hilft, wenden Sie sich an die ursprünglichen Entwickler der oben genannten Erweiterungen.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@ Verknüpfung aufheben]]></value>
 		<value><![CDATA[-Marke auswählen-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Lieferanten auswählen-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Erweitert]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL-Aliase]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Weiterleitungen]]></value>
 	</definition>
 </definitions>

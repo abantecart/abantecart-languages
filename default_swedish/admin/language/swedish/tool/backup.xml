@@ -49,6 +49,14 @@
 		<value><![CDATA[Varning: Du har inte behörighet att ändra säkerhetskopior!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Varning: Endast användare i gruppen Top Administrator kan återställa databasen från en SQL-fil!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Varning: SQL-filen innehåller förbjudna eller ej stödda instruktioner. Inget återställdes. Endast dumpar med tabellstruktur och data accepteras (AbanteCart-säkerhetskopia, mysqldump, phpMyAdmin). Detaljer:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Varning: Vänligen ange vad du vill säkerhetskopiera eller importera!]]></value>
 	</definition>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Pošiljanje]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Uspeh: Spremenili ste način pošiljanja FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[FedEx API-ključ:<br /><span class="help">Vnesite API-ključ za izbrano okolje.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[FedEx skrivni ključ:<br /><span class="help">Vnesite skrivni ključ za izbrano okolje.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Številka računa:<br /><span class="help">Vnesite številko računa FedEx, ki vam je bila dodeljena; obvezno.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Naslov:<br /><span class="help">Ulični naslov za pošiljanje.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[Mesto:<br /><span class="help">Pošiljanje iz mesta.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Država:<br /><span class="help">Zvezna država ali provinca, iz katere se pošilja (dve črki). Obvezno za ZDA in Kanado.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[Poštna številka:<br /><span class="help">Pošiljanje iz poštne številke.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Država:<br /><span class="help">Pošiljanje iz države (dve črki).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Vrsta ponudbe:<br /><span class="help">Ponudba za dostavo na stanovanjski ali poslovni naslov.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Stanovanjski]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Komercialno]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[Dodatni stroški:<br /><span class="help">Dodatni strošek, ki se obračuna pri ponudbi FedEx.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FEDEX Prva dostava čez noč]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX prednostna dostava čez noč]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX Standard Overnight]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX 2. dan]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX Express Saver]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX zemeljska dostava / dostava na dom]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Opozorilo: Nimate dovoljenja za spreminjanje dostave FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Ustvarite projekt z dostopom do API-ja za cene in čase dostave v <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">portalu za razvijalce FedEx</a>. Uporabite ključ API-ja, skrivni ključ in številko računa za izbrano testno ali produkcijsko okolje. Za navodila za nastavitev po korakih si oglejte pomoč za razširitev.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Testni način:<br /><span class="help">Želite uporabiti produkcijski ali testni strežnik plačilnega prehoda?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Da]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Neodzivajte]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Preizkusite svojo povezavo:<span class="help">Preverite lahko, ali so vnesene poverilnice API pravilne.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Preizkus]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[Povezava je uspešna in poverilnice API so pravilno konfigurirane.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Napaka! Preverite, ali je razširitev VKLOPLJENA.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Davčni razred:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- Brez ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Lokacija:<br /><span class="help">Prikaži FedEx samo za naslove iz izbrane lokacije.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Vse lokacije]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Vrstni red:]]></value>
+	</definition>
+</definitions>

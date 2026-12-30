@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Neboli nájdené žiadne výsledky.]]></value>
+		<value><![CDATA[Nenašiel sa žiadny výsledok.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Vymazať denník]]></value>
+		<value><![CDATA[Vymazať]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Upozornenie: Nepodarilo sa zapísať súbor na disk!]]></value>
+		<value><![CDATA[Upozornenie: Súbor sa nepodarilo zapísať na disk!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -499,7 +499,7 @@ Odpojiť]]></value>
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Kliknite na obrázok, aby ste ho zmenili.]]></value>
+		<value><![CDATA[Kliknite na obrázok, ak ho chcete zmeniť.]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -511,7 +511,7 @@ Odpojiť]]></value>
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Prosím, potvrďte odstránenie]]></value>
+		<value><![CDATA[Potvrďte, prosím, odstránenie]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -555,7 +555,11 @@ Odpojiť]]></value>
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Kliknite pre výber súboru]]></value>
+		<value><![CDATA[Kliknutím prehľadáte súbor]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Súbor „{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (pozrite si direktívy PHP upload_max_filesize a post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -655,7 +659,7 @@ Odpojiť]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Začnite písať (name, model, sku, etc.) a vyberte výsledok]]></value>
+		<value><![CDATA[Začnite písať (názov, model, SKU atď.) na vyhľadanie a výber výsledku]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@ Odpojiť]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Skopírujte a vložte toto do svojho HTML kódu tam, kde chcete predávať]]></value>
+		<value><![CDATA[Skopírujte a vložte toto do svojho kódu HTML tam, kde chcete predávať]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Skopírujte a vložte túto URL adresu na svoju ďalšiu stránku, na ktorej chcete predávať.]]></value>
+		<value><![CDATA[Skopírujte a vložte túto adresu URL na inú stránku, na ktorej chcete predávať]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@ Odpojiť]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Nasledujúce rozšírenia <br> %s <br> obsahujú stránky alebo rozloženia, ktoré sa vo vybranej šablóne nenachádzajú. Ak chcete zahrnúť funkcie týchto rozšírení, budete ich musieť po aktivácii novej šablóny preinštalovať. Ak ani preinštalácia nepomôže, obráťte sa na pôvodných vývojárov týchto rozšírení o pomoc.]]></value>
+		<value><![CDATA[Nasledujúce rozšírenia <br> %s <br> obsahujú stránky alebo rozloženia, ktoré sa nenachádzajú vo vybranej šablóne. Ak chcete zahrnúť funkcie z týchto rozšírení, po povolení novej šablóny ich budete musieť znova nainštalovať. Ak opätovná inštalácia nepomôže, požiadajte o pomoc pôvodných vývojárov uvedených rozšírení.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@ Odpojiť]]></value>
 		<value><![CDATA[-Vyberte značku-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Vyberte dodávateľa-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Pokročilé]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[Aliasy URL]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Presmerovania]]></value>
 	</definition>
 </definitions>

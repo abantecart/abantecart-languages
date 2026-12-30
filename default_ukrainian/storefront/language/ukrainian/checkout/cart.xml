@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Сума проміжного підсумку вашого замовлення перевищує максимально дозволену суму %s за замовлення. Будь ласка, видаліть деякі товари з вашого кошика!]]></value>
+		<value><![CDATA[Проміжна сума вашого замовлення перевищує максимальну кількість %s, дозволену для одного замовлення. Будь ласка, видаліть деякі товари з кошика!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Дозволені лише файли з розширенням(ями) %s!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Список дозволених розширень файлів порожній!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[Мінімальний розмір файлу для завантаження становить %s Kb.]]></value>
+		<value><![CDATA[Мінімальний розмір файлу для завантаження — %s Кб.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[Максимальний розмір файлу для завантаження – %s Кб.]]></value>
+		<value><![CDATA[Максимальний розмір файлу для завантаження — %s Кб.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Допустима кількість товару нижча за мінімально необхідну. Кількість встановлено на мінімальну.]]></value>
+		<value><![CDATA[Дозволена кількість товару нижча за мінімально необхідну. Кількість встановлено на мінімально допустимий рівень.]]></value>
 	</definition>
 </definitions>

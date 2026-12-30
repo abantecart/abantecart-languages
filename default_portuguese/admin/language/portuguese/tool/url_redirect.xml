@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Redirecionamentos]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Origem]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Ação]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Estado]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Acessos]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Último acesso]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Adicionar redirecionamento]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Editar redirecionamento]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Sucesso: o redirecionamento foi salvo!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[domínio de referência ou IP do visitante]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Exato: caminho ou palavra-chave de SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefixo: o caminho começa com uma origem (o restante do caminho é acrescentado ao destino)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Expressão regular: use $1, $2 ... no destino]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Consulta: a solicitação contém todos os parâmetros de origem]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Movido Permanentemente]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Encontrado (temporário)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Proibido]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Não encontrado]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Removido]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Tipo de correspondência]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Origem<span class="help">Opcional quando o Host de origem está definido (a regra se aplica então a qualquer URL). Caminho sem domínio (/old-product), palavra-chave de SEO (old-product), string de consulta (rt=product/product&product_id=12) ou expressão regular sem delimitadores (^/old/(.*)$). Uma expressão regular com um ponto de interrogação escapado é verificada em relação ao caminho com a string de consulta: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Host de origem<span class="help">Domínio do referenciador HTTP (o site de onde o visitante veio) ou endereço IP do visitante. Deixe vazio para aplicar a regra a qualquer visitante. Obrigatório se Source e os cabeçalhos HTTP de origem estiverem vazios.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Cabeçalhos HTTP de origem<span class="help">Cabeçalhos da solicitação do visitante no formato HTTP, um por linha: <i>User-Agent: Googlebot</i>. A regra funciona quando TODOS os cabeçalhos listados estão presentes na solicitação e contêm o texto especificado (sem distinção entre maiúsculas e minúsculas). Sem um valor (<i>Accept-Language:</i>), apenas a presença do cabeçalho é verificada.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Os cabeçalhos HTTP de origem devem estar no formato HTTP "Nome: valor", um cabeçalho por linha, até 2048 caracteres no total!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Ação]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Destino<span class="help">URL relativa (/new-product) ou absoluta (https://example.com/new-product). Obrigatório para 301 e 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Manter a string de consulta<span class="help">Anexar a string de consulta original ao URL de destino.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Prioridade<span class="help">As regras são verificadas do menor para o maior valor. A primeira regra correspondente é aplicada.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Comentário]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Acessos]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Último golpe]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Aviso: Você não tem permissão para modificar redirecionamentos!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Redirecionamento não encontrado.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Preencha a Origem, o Host de origem ou os Cabeçalhos HTTP de origem. A Origem não deve exceder 2048 caracteres!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[A origem não é uma expressão regular válida!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[A origem deve ser uma string de consulta, por exemplo, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Já existe uma regra com a mesma origem, host de origem e tipo de correspondência.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Tipo de correspondência desconhecido!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Ação desconhecida!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[O destino é obrigatório para redirecionamentos 301 e 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[O destino não pode exceder 2048 caracteres!]]></value>
+	</definition>
+</definitions>

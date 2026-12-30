@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Ingen resultater funnet.]]></value>
+		<value><![CDATA[Ingen resultater ble funnet.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Tøm logg]]></value>
+		<value><![CDATA[Tøm]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Advarsel: Kunne ikke skrive fil til disk!]]></value>
+		<value><![CDATA[Advarsel: Kunne ikke skrive filen til disk!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -499,7 +499,7 @@ Koble fra]]></value>
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Klikk på bildet for å endre det]]></value>
+		<value><![CDATA[Klikk på bildet for å endre det.]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -511,7 +511,7 @@ Koble fra]]></value>
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Vennligst bekreft sletting]]></value>
+		<value><![CDATA[Bekreft sletting]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -558,6 +558,10 @@ Koble fra]]></value>
 		<value><![CDATA[Klikk for å bla gjennom filen]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Fil "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (se php-direktivene upload_max_filesize og post_max_size).]]></value>
+	</definition>
+	<definition>
 		<key>text_browse</key>
 		<value><![CDATA[Bla gjennom]]></value>
 	</definition>
@@ -567,7 +571,7 @@ Koble fra]]></value>
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[SEO-nøkkelord <a target="_blank" href="%s">"%s"</a> eksisterer allerede!]]></value>
+		<value><![CDATA[SEO-nøkkelordet <a target="_blank" href="%s">"%s"</a> finnes allerede!]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -655,7 +659,7 @@ Koble fra]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Begynn å skrive (name, model, sku, etc.) for å slå opp og velge resultat]]></value>
+		<value><![CDATA[Begynn å skrive (navn, modell, SKU osv.) for å slå opp og velge resultatet]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@ Koble fra]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Kopier og lim dette inn i din HTML-kode der du ønsker å selge]]></value>
+		<value><![CDATA[Kopier og lim dette inn i HTML-koden der du vil selge]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Kopier og lim inn denne URL-en på et av dine andre nettsteder der du ønsker å selge]]></value>
+		<value><![CDATA[Kopier og lim inn denne URL-en på et annet nettsted der du ønsker å selge]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@ Koble fra]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Følgende utvidelser <br> %s <br> inkluderer sider eller oppsett som ikke er til stede i den valgte malen. For å inkludere funksjoner fra disse utvidelsene må du installere utvidelsene på nytt etter at du har aktivert den nye malen. Hvis ominstallering ikke hjelper, kontakt de opprinnelige utviklerne av de ovennevnte utvidelsene for hjelp.]]></value>
+		<value><![CDATA[Følgende utvidelser <br> %s <br> inkluderer sider eller oppsett som ikke finnes i den valgte malen. For å inkludere funksjoner fra disse utvidelsene må du installere utvidelsene på nytt etter at du har aktivert en ny mal. Hvis en ny installasjon ikke hjelper, kan du kontakte de opprinnelige utviklerne av utvidelsene ovenfor for å få hjelp.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@ Koble fra]]></value>
 		<value><![CDATA[-Velg merke-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Velg leverandør-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Avansert]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL-aliaser]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Omdirigeringer]]></value>
 	</definition>
 </definitions>

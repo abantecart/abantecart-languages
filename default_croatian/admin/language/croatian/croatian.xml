@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <definitions>
 	<definition>
 		<key>code</key>
@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Nema rezultata.]]></value>
+		<value><![CDATA[Nije pronađen nijedan rezultat.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Isprazni zapisnik]]></value>
+		<value><![CDATA[Očisti]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Upozorenje: Neuspjelo pisanje datoteke na disk!]]></value>
+		<value><![CDATA[Upozorenje: Zapisivanje datoteke na disk nije uspjelo!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -500,7 +500,7 @@ Obriši]]></value>
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Kliknite na sliku da je promijenite]]></value>
+		<value><![CDATA[Kliknite na sliku da biste je promijenili.]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -512,7 +512,7 @@ Obriši]]></value>
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Molimo potvrdite brisanje]]></value>
+		<value><![CDATA[Potvrdite brisanje.]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -556,7 +556,11 @@ Obriši]]></value>
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Kliknite za odabir datoteke]]></value>
+		<value><![CDATA[Kliknite za pregledavanje datoteke]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Datoteka "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (pogledajte PHP direktive upload_max_filesize i post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -656,7 +660,7 @@ Obriši]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Počnite upisivati (name, model, sku, itd.) da biste potražili i odabrali rezultat]]></value>
+		<value><![CDATA[Počnite upisivati (naziv, model, SKU itd.) kako biste pronašli i odabrali rezultat.]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -684,11 +688,11 @@ Obriši]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Kopirajte i zalijepite ovo u svoj HTML-kod tamo gdje želite prodavati]]></value>
+		<value><![CDATA[Kopirajte i zalijepite ovo u svoj HTML kod na mjestu na kojem želite prodavati]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Kopirajte i zalijepite ovaj URL na drugu svoju stranicu na kojoj želite prodavati.]]></value>
+		<value><![CDATA[Kopirajte i zalijepite ovaj URL na drugu web-stranicu na kojoj želite prodavati]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -772,7 +776,7 @@ Obriši]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Sljedeće ekstenzije <br> %s <br> sadrže stranice ili izglede koji nisu prisutni u odabranom predlošku. Da biste uključili značajke iz ovih ekstenzija, morat ćete ponovno instalirati ekstenzije nakon što omogućite novi predložak. Ako ponovno instaliranje ne pomogne, obratite se izvornim programerima gore navedenih ekstenzija za pomoć.]]></value>
+		<value><![CDATA[Sljedeća proširenja <br> %s <br> uključuju stranice ili izglede koji nisu prisutni u odabranom predlošku. Da biste uključili značajke ovih proširenja, morat ćete ih ponovno instalirati nakon što omogućite novi predložak. Ako ponovna instalacija ne pomogne, za pomoć se obratite izvornim programerima gore navedenih proširenja.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -795,7 +799,23 @@ Obriši]]></value>
 		<value><![CDATA[-Odaberite marku-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Odaberi dobavljača-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Napredno]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL aliasi]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Preusmjeravanja]]></value>
 	</definition>
 </definitions>

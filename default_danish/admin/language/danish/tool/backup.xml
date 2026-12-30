@@ -49,6 +49,14 @@
 		<value><![CDATA[Advarsel: Du har ikke tilladelse til at ændre backups!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Advarsel: Kun brugere i gruppen Topadministrator kan gendanne databasen fra en SQL-fil!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Advarsel: SQL-filen indeholder forbudte eller ikke-understøttede sætninger. Intet blev gendannet. Kun dumps med tabelstruktur og data accepteres (AbanteCart-sikkerhedskopi, mysqldump, phpMyAdmin). Detaljer:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Advarsel: sæt venligst hvad du ønsker at sikkerhedskopiere eller import!]]></value>
 	</definition>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Átirányítások]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[Azonosító]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Forrás]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Művelet]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Állapot]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Találatok]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Utolsó találat]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Átirányítás hozzáadása]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Átirányítás szerkesztése]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Siker: Az átirányítás mentése sikerült!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[hivatkozó domain vagy látogató IP-címe]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Pontos: útvonal vagy SEO-kulcsszó]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Előtag: az útvonal egy forrással kezdődik (az útvonal többi része hozzáfűződik a célhoz)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Reguláris kifejezés: használja a $1, $2 ... értékeket a célban]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Lekérdezés: a kérés tartalmazza az összes forrásparamétert]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Véglegesen áthelyezve]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Található (ideiglenes)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Hozzáférés megtagadva]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Nem található]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Nincs többé elérhető]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Állapot]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Egyezés típusa]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Forrás<span class="help">Nem kötelező, ha a Forrás gazdagép be van állítva (a szabály ekkor bármely URL-re érvényes). Tartomány nélküli útvonal (/old-product), SEO-kulcsszó (old-product), lekérdezési karakterlánc (rt=product/product&product_id=12) vagy határolók nélküli reguláris kifejezés (^/old/(.*)$). A feloldó kérdőjelet tartalmazó reguláris kifejezést a rendszer az útvonalon és a lekérdezési karakterláncon ellenőrzi: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Forrás gazdagép<span class="help">A HTTP-hivatkozó tartományneve (az a webhely, ahonnan a látogató érkezett) vagy a látogató IP-címe. Hagyja üresen, ha a szabályt bármely látogatóra alkalmazni szeretné. Kötelező, ha a Forrás és a Forrás HTTP-fejlécek mező üres.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Forrás HTTP-fejlécek<span class="help">Látogatói kérés fejlécei HTTP-formátumban, soronként egy: <i>User-Agent: Googlebot</i>. A szabály akkor működik, ha az összes felsorolt fejléc jelen van a kérésben, és tartalmazza a megadott szöveget (kis- és nagybetűk nem számítanak). Érték nélkül (<i>Accept-Language:</i>) csak a fejléc jelenlétét ellenőrzi.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[A forrás HTTP-fejléceknek HTTP-formátumban kell lenniük: „Név: érték”, soronként egy fejléc, összesen legfeljebb 2048 karakter!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Művelet]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Cél<span class="help">Relatív (/új-termék) vagy abszolút (https://example.com/új-termék) URL. 301 és 302 esetén kötelező.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Lekérdezési karakterlánc megtartása<span class="help">Az eredeti lekérdezési karakterlánc hozzáfűzése a cél URL-hez.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Prioritás<span class="help">A szabályok ellenőrzése az alacsonyabb értéktől a magasabb felé történik. Az első egyező szabály kerül alkalmazásra.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Megjegyzés]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Találatoci]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Utolsó találat]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Figyelmeztetés: Nincs jogosultsága az átirányítások módosítására!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Az átirányítás nem található.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Adja meg a Source, Source Host vagy Source HTTP Headers mezőt. A Source legfeljebb 2048 karakter hosszú lehet!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[A forrás nem érvényes reguláris kifejezés!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[A forrásnak lekérdezési karakterláncnak kell lennie, például: rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Már létezik egy szabály ugyanezzel a forrással, forráshoszttal és egyezési típussal.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Ismeretlen egyezéstípus!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Ismeretlen művelet!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[A cél megadása kötelező 301-es és 302-es átirányítások esetén!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[A cél legfeljebb 2048 karakter lehet!]]></value>
+	</definition>
+</definitions>

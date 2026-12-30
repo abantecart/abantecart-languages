@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Omdirigeringar]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Källa]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Åtgärd]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Träffar]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Senaste träffen]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Lägg till omdirigering]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Redigera omdirigering]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Klart: Omdirigeringen har sparats!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[referer-domän eller besökarens IP-адрес]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Exakt: sökväg eller SEO-nyckelord]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefix: sökvägen börjar med en källa (resten av sökvägen läggs till målet)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Reguljärt uttryck: använd $1, $2 ... i målet]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Fråga: begäran innehåller alla källparametrar]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Flyttad permanent]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Hittad (tillfälligt)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Förbjuden]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Hittades inte]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Borttagen]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Matchningstyp]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Källa<span class="help">Valfritt när källvärd är angiven (regeln gäller då för alla URL:er). Sökväg utan domän (/old-product), SEO-nyckelord (old-product), frågesträng (rt=product/product&product_id=12) eller reguljärt uttryck utan avgränsare (^/old/(.*)$). Ett reguljärt uttryck med ett escapet frågetecken kontrolleras mot sökvägen med frågesträngen: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Källvärd<span class="help">Domän för HTTP-hänvisaren (webbplatsen som besökaren kom från) eller besökarens IP-adress. Lämna tomt för att tillämpa regeln på alla besökare. Krävs om Källa och HTTP-källhuvuden är tomma.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[HTTP-källhuvuden<span class="help">Besökarens förfrågningshuvuden i HTTP-format, ett per rad: <i>User-Agent: Googlebot</i>. Regeln gäller när ALLA angivna huvuden finns i förfrågan och innehåller den angivna texten (skiftlägesokänsligt). Utan ett värde (<i>Accept-Language:</i>) kontrolleras endast om huvudet finns.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Källans HTTP-rubriker måste ha HTTP-formatet ”Namn: värde”, en rubrik per rad, högst 2048 tecken totalt!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Åtgärd]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Mål<span class="help">Relativ (/new-product) eller absolut (https://example.com/new-product) URL. Krävs för 301 och 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Behåll frågesträngen<span class="help">Lägg till den ursprungliga frågesträngen i mål-URL:en.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Prioritet<span class="help">Regler kontrolleras från lägre till högre värde. Den första matchande regeln tillämpas.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Kommentar]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Träffar]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Senaste träff]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Varning: Du har inte behörighet att ändra omdirigeringar!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Omdirigeringen hittades inte.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Fyll i Source, Source Host eller Source HTTP Headers. Source får inte innehålla fler än 2048 tecken!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Källan är inte ett giltigt reguljärt uttryck!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Källan måste vara en frågesträng, till exempel rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[En regel med samma källa, källvärd och matchningstyp finns redan.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Okänd matchningstyp!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Okänd åtgärd!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Målet krävs för 301- och 302-omdirigeringar!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Målet får inte överstiga 2048 tecken!]]></value>
+	</definition>
+</definitions>

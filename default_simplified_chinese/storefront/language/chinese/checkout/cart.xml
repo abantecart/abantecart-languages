@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[您的订单小计金额超出了每单允许的最大%s金额。请从购物车中移除一些商品！]]></value>
+		<value><![CDATA[您的订单小计金额超过了每笔订单允许的 %s 最大数量。请从购物车中移除一些商品！]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[仅允许扩展名(s)为%s的文件！]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[允许的文件扩展名列表为空！]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[上传的最小文件大小为 %s Kb。]]></value>
+		<value><![CDATA[上传文件的最小大小为 %s Kb。]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[最大上传文件大小为 %s Kb。]]></value>
+		<value><![CDATA[允许上传的最大文件大小为 %s Kb。]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[允许的产品数量低于所需的最小数量。数量已设置为最小数量。]]></value>
+		<value><![CDATA[允许的商品数量低于所需的最小数量。数量已设置为最小值。]]></value>
 	</definition>
 </definitions>

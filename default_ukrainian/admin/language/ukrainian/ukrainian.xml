@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Очистити журнал]]></value>
+		<value><![CDATA[Очистити]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Попередження: не вдалося записати файл на диск!]]></value>
+		<value><![CDATA[Попередження: Не вдалося записати файл на диск!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -511,7 +511,7 @@
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Будь ласка, підтвердіть видалення]]></value>
+		<value><![CDATA[Будь ласка, підтвердьте видалення]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -558,6 +558,10 @@
 		<value><![CDATA[Натисніть, щоб вибрати файл]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Файл "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} КБ (див. директиви PHP upload_max_filesize і post_max_size).]]></value>
+	</definition>
+	<definition>
 		<key>text_browse</key>
 		<value><![CDATA[Переглядати]]></value>
 	</definition>
@@ -567,7 +571,7 @@
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[SEO-ключове слово <a target="_blank" href="%s">"%s"</a> вже існує!]]></value>
+		<value><![CDATA[SEO-ключове слово <a target="_blank" href="%s">"%s"</a> уже існує!]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -655,7 +659,7 @@
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Почніть вводити (name, model, sku, etc.), щоб знайти та вибрати результат]]></value>
+		<value><![CDATA[Почніть вводити (назву, модель, артикул тощо), щоб знайти та вибрати результат]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Скопіюйте та вставте це у свій HTML-код там, де ви хочете продавати]]></value>
+		<value><![CDATA[Скопіюйте й вставте це у свій HTML-код у місці, де ви хочете продавати.]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Скопіюйте й вставте цю URL-адресу на своєму іншому сайті, де ви хочете продавати]]></value>
+		<value><![CDATA[Скопіюйте та вставте цю URL-адресу на інший ваш сайт, де ви хотіли б продавати]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Наступні розширення <br> %s <br> містять сторінки або макети, яких немає в обраному шаблоні. Щоб включити функції з цих розширень, вам потрібно перевстановити розширення після активації нового шаблону. Якщо перевстановлення не допоможе, зверніться за допомогою до оригінальних розробників згаданих вище розширень.]]></value>
+		<value><![CDATA[Наведені нижче розширення <br> %s <br> містять сторінки або макети, яких немає у вибраному шаблоні. Щоб скористатися функціями цих розширень, потрібно перевстановити їх після ввімкнення нового шаблону. Якщо перевстановлення не допоможе, зверніться по допомогу до розробників наведених вище розширень.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@
 		<value><![CDATA[-Виберіть бренд-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Виберіть постачальника-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Розширений]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[Псевдоніми URL]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Перенаправлення]]></value>
 	</definition>
 </definitions>

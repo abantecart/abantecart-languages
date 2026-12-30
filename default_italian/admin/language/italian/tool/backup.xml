@@ -49,6 +49,14 @@
 		<value><![CDATA[ATTENZIONE: Non hai l'autorizzazione per modificare il backups!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Attenzione: Solo gli utenti del gruppo Amministratori principali possono ripristinare il database da un file SQL!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Attenzione: il file SQL contiene istruzioni vietate o non supportate. Non è stato ripristinato nulla. Sono accettati solo dump con struttura delle tabelle e dati (backup di AbanteCart, mysqldump, phpMyAdmin). Dettagli:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Avvertimento: Si prega di ottenere ciò che si desidera effettuare il backup o importare!]]></value>
 	</definition>

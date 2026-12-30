@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Din ordres delsum overskrider det maksimale beløb på %s, der er tilladt pr. ordre. Fjern venligst nogle varer fra din indkøbskurv!]]></value>
+		<value><![CDATA[Subtotalbeløbet for din ordre overstiger det maksimale antal %s, der er tilladt pr. ordre. Fjern venligst nogle varer fra din indkøbskurv!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Kun filer med filendelse(r) %s er tilladt!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Listen over tilladte filtypenavne er tom!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[Minimum filstørrelse for upload er %s Kb.]]></value>
+		<value><![CDATA[Den mindste filstørrelse for upload er %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[Maksimal filstørrelse ved upload er %s Kb.]]></value>
+		<value><![CDATA[Den maksimale filstørrelse for upload er %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Den tilladte mængde af produktet er under det krævede minimum. Mængden blev sat til det krævede minimum.]]></value>
+		<value><![CDATA[Den tilladte produktmængde er under det krævede minimum. Mængden blev sat til minimumsantallet.]]></value>
 	</definition>
 </definitions>

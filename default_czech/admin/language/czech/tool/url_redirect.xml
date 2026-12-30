@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Přesměrování]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID → ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Zdroj]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Akce]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Stav]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Zobrazení]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Poslední zásah]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Přidat přesměrování]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Upravit přesměrování]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Úspěch: Přesměrování bylo uloženo!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[doména odkazující stránky nebo IP adresa návštěvníka]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Přesná: cesta nebo SEO klíčové slovo]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefix: cesta začíná zdrojem (zbytek cesty se připojí k cíli)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Regulární výraz: v cíli použijte $1, $2 ...]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Dotaz: požadavek obsahuje všechny zdrojové parametry]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Trvale přesunuto]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Nalezeno (dočasně)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Zakázáno]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Nenalezeno]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Zaniklo]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Stav]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Typ shody]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Zdroj<span class="help">Volitelné, pokud je nastaven zdrojový hostitel (pravidlo se pak vztahuje na jakoukoli adresu URL). Cesta bez domény (/old-product), SEO klíčové slovo (old-product), řetězec dotazu (rt=product/product&product_id=12) nebo regulární výraz bez oddělovačů (^/old/(.*)$). Regulární výraz s escapovaným otazníkem se kontroluje proti cestě s řetězcem dotazu: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Zdrojový hostitel<span class="help">Doména HTTP refereru (stránky, ze které návštěvník přišel) nebo IP adresa návštěvníka. Ponechte prázdné, pokud chcete pravidlo použít pro všechny návštěvníky. Povinné, pokud jsou Zdroj a Zdrojové HTTP hlavičky prázdné.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Zdrojové hlavičky HTTP<span class="help">Hlavičky požadavku návštěvníka ve formátu HTTP, jedna na řádek: <i>User-Agent: Googlebot</i>. Pravidlo se použije, pokud jsou v požadavku přítomny VŠECHNY uvedené hlavičky a obsahují zadaný text (bez rozlišení velikosti písmen). Bez hodnoty (<i>Accept-Language:</i>) se kontroluje pouze přítomnost hlavičky.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Zdrojové HTTP hlavičky musí mít formát HTTP „Název: hodnota“, jedna hlavička na řádek, celkem maximálně 2048 znaků!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Akce]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Cíl<span class="help">Relativní (/new-product) nebo absolutní (https://example.com/new-product) URL. Povinné pro 301 a 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Zachovat řetězec dotazu<span class="help">Připojit původní řetězec dotazu k cílové URL.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Priorita<span class="help">Pravidla se kontrolují od nižší po vyšší hodnotu. Použije se první odpovídající pravidlo.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Komentář]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Zobrazení]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Poslední zásah]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Varování: Nemáte oprávnění upravovat přesměrování!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Přesměrování nebylo nalezeno.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Vyplňte pole Source, Source Host nebo Source HTTP Headers. Source nesmí přesáhnout 2048 znaků!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Zdroj není platný regulární výraz!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Zdroj musí být řetězec dotazu, například rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Pravidlo se stejným zdrojem, hostitelem zdroje a typem shody již existuje.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Neznámý typ shody!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Neznámá akce!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Cíl je povinný pro přesměrování 301 a 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Cíl nesmí překročit 2048 znaků!]]></value>
+	</definition>
+</definitions>

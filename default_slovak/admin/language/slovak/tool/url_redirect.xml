@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Presmerovania]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Zdroj]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Akcia]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Stav]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Zásahy]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Posledný zásah]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Pridať presmerovanie]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Upraviť presmerovanie]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Úspech: Presmerovanie bolo uložené!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[doména odkazujúcej stránky alebo IP adresa návštevníka]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Presné: cesta alebo SEO kľúčové slovo]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Predpona: cesta sa začína zdrojom (zvyšok cesty sa pridá k cieľu)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Regulárny výraz: v cieli použite $1, $2 ...]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Dopyt: požiadavka obsahuje všetky zdrojové parametre]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Trvalo presunuté]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Nájdené (dočasne)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Zakázané]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Nenájdené]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Prečo prečo?]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Stav]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Typ zhody]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Zdroj<span class="help">Voliteľné, ak je nastavený zdrojový hostiteľ (pravidlo sa potom vzťahuje na ľubovoľnú URL). Cesta bez domény (/old-product), SEO kľúčové slovo (old-product), reťazec dopytu (rt=product/product&product_id=12) alebo regulárny výraz bez oddeľovačov (^/old/(.*)$). Regulárny výraz s escapovaným otáznikom sa kontroluje voči ceste spolu s reťazcom dopytu: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Zdrojový hostiteľ<span class="help">Doména HTTP referera (stránka, z ktorej návštevník prišiel) alebo IP adresa návštevníka. Ak chcete pravidlo uplatniť na ľubovoľného návštevníka, nechajte prázdne. Povinné, ak sú polia Zdroj a HTTP hlavičky zdroja prázdne.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Zdrojové hlavičky HTTP<span class="help">Hlavičky požiadavky návštevníka vo formáte HTTP, každá na samostatnom riadku: <i>User-Agent: Googlebot</i>. Pravidlo funguje, keď sú v požiadavke prítomné VŠETKY uvedené hlavičky a obsahujú zadaný text (bez rozlišovania veľkých a malých písmen). Ak nie je uvedená hodnota (<i>Accept-Language:</i>), kontroluje sa iba prítomnosť hlavičky.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Zdrojové hlavičky HTTP musia byť vo formáte HTTP „Názov: hodnota“, jedna hlavička na riadok, spolu najviac 2048 znakov!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Akcia]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Cieľ<span class="help">Relatívna (/new-product) alebo absolútna (https://example.com/new-product) URL. Povinné pre 301 a 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Zachovať reťazec dopytu<span class="help">Pripojiť pôvodný reťazec dopytu k cieľovej URL.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Priorita<span class="help">Pravidlá sa kontrolujú od nižšej po vyššiu hodnotu. Použije sa prvé pravidlo, ktoré sa zhoduje.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Komentár]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Zobrazenia]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Posledný zásah]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Upozornenie: Nemáte povolenie upravovať presmerovania!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Presmerovanie sa nenašlo.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Vyplňte zdroj, hostiteľa zdroja alebo hlavičky HTTP zdroja. Zdroj nesmie presiahnuť 2048 znakov!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Zdroj nie je platný regulárny výraz!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Zdroj musí byť reťazec dopytu, napríklad, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Pravidlo s rovnakým zdrojom, zdrojovým hostiteľom a typom zhody už existuje.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Neznámy typ zhody!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Neznáma akcia!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Cieľ je povinný pre presmerovania 301 a 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Cieľ nesmie prekročiť 2048 znakov!]]></value>
+	</definition>
+</definitions>

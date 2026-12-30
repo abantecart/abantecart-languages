@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <definitions>
 	<definition>
 		<key>heading_title</key>
@@ -47,6 +47,14 @@
 	<definition>
 		<key>error_permission</key>
 		<value><![CDATA[Upozorenje: Nemate dozvolu za izmjenu sigurnosnih kopija!]]></value>
+	</definition>
+	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Upozorenje: Samo korisnici grupe glavnih administratora mogu vratiti bazu podataka iz SQL datoteke!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Upozorenje: SQL datoteka sadrži zabranjene ili nepodržane naredbe. Ništa nije vraćeno. Prihvaćaju se samo ispisi sa strukturom tablica i podacima (AbanteCart sigurnosna kopija, mysqldump, phpMyAdmin). Pojedinosti:]]></value>
 	</definition>
 	<definition>
 		<key>error_nothing_to_do</key>

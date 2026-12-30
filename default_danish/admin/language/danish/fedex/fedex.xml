@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Forsendelse]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Succes: Du har ændret forsendelsesmetoden FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[FedEx API-nøgle:<br /><span class="help">Indtast API-nøglen for det valgte miljø.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[FedEx-hemmelig nøgle:<br /><span class="help">Indtast den hemmelige nøgle for det valgte miljø.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Kontonummer:<br /><span class="help">Indtast det FedEx-kontonummer, der er tildelt dig. Påkrævet.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Adresse:<br /><span class="help">Afsendelsesadresse.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[By:<br /><span class="help">Forsendelse fra by.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Stat:<br /><span class="help">Forsendelse fra stat eller provins (to bogstaver). Påkrævet for USA og Canada.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[Postnummer:<br /><span class="help">Forsendelse fra postnummer.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Land:<br /><span class="help">Forsendelse fra land (to bogstaver).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Tilbudstype:<br /><span class="help">Tilbud på levering til private eller erhvervskunder.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Beboelse]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Kommerciel]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[Ekstra gebyrer:<br /><span class="help">Ekstra gebyr pålagt FedEx-tilbuddet.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FedEx tidligt om morgenen]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX Prioritet natten over]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX Standard Overnight]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX 2. dag]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX Express Saver]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX Ground / Hjemmelevering]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Advarsel: Du har ikke tilladelse til at ændre forsendelsesmetoden FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Opret et projekt med adgang til API'et Rates and Transit Times i <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">FedEx Developer Portal</a>. Brug API-nøglen, den hemmelige nøgle og kontonummeret for det valgte sandbox- eller produktionsmiljø. Se udvidelsens hjælp for en trinvis opsætning.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Testtilstand:<br /><span class="help">Brug live- eller testgatewayserveren?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Ja]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Nej]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Test din forbindelse:<span class="help">Du kan teste, om de API-legitimationsoplysninger, du har indtastet, er korrekte.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Test]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[Forbindelsen er oprettet, og API-legitimationsoplysningerne er konfigureret korrekt.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Fejl! Tjek, om udvidelsen er slået TIL.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Momsklasse:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- None ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Placering:<br /><span class="help">Vis kun FedEx for adresser fra den valgte placering.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Alle placeringer]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Sorteringsrækkefølge:]]></value>
+	</definition>
+</definitions>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Przekierowania]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Źródło]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Akcja]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Odsłony]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Ostatnie trafienie]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Dodaj przekierowanie]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Edytuj przekierowanie]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Sukces: Przekierowanie zostało zapisane!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[domena strony odsyłającej lub adres IP odwiedzającego]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Dokładna: ścieżka lub słowo kluczowe SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefiks: ścieżka zaczyna się od źródła (reszta ścieżki zostaje dodana do celu)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Wyrażenie regularne: użyj $1, $2 ... w celu docelowym]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Zapytanie: żądanie zawiera wszystkie parametry źródłowe]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Przeniesiono na stałe]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Znaleziono (tymczasowo)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Zabroniono]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Nie znaleziono]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Niedostępne na zawsze]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Typ dopasowania]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Źródło<span class="help">Opcjonalne, gdy ustawiono host źródłowy (reguła będzie wtedy stosowana do dowolnego adresu URL). Ścieżka bez domeny (/old-product), słowo kluczowe SEO (old-product), ciąg zapytania (rt=product/product&product_id=12) lub wyrażenie regularne bez separatorów (^/old/(.*)$). Wyrażenie regularne z escapowanym znakiem zapytania jest sprawdzane względem ścieżki wraz z ciągiem zapytania: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Host źródłowy<span class="help">Domena nagłówka HTTP referer (witryna, z której pochodzi odwiedzający) lub adres IP odwiedzającego. Pozostaw puste, aby zastosować regułę do dowolnego odwiedzającego. Wymagane, jeśli pola Źródło i Nagłówki HTTP źródła są puste.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Nagłówki HTTP źródła<span class="help">Nagłówki żądania odwiedzającego w formacie HTTP, po jednym w wierszu: <i>User-Agent: Googlebot</i>. Reguła działa, gdy wszystkie wymienione nagłówki są obecne w żądaniu i zawierają podany tekst (bez rozróżniania wielkości liter). Jeśli wartość nie została podana (<i>Accept-Language:</i>), sprawdzana jest tylko obecność nagłówka.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Nagłówki HTTP źródła muszą mieć format HTTP „Nazwa: wartość”, po jednym nagłówku w każdym wierszu, łącznie do 2048 znaków!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Akcja]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Cel podróży<span class="help">Względny (/new-product) lub bezwzględny (https://example.com/new-product) adres URL. Wymagany dla 301 i 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Zachowaj ciąg zapytania<span class="help">Dołącz oryginalny ciąg zapytania do docelowego adresu URL.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Priorytet<span class="help">Reguły są sprawdzane od najniższej do najwyższej wartości. Zastosowana zostaje pierwsza pasująca reguła.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Komentarz]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Trafienia]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Ostatnie trafienie]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Ostrzeżenie: Nie masz uprawnień do modyfikowania przekierowań!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Nie znaleziono przekierowania.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Wypełnij Źródło, Host źródła lub Nagłówki HTTP źródła. Źródło nie może przekraczać 2048 znaków!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Źródło nie jest prawidłowym wyrażeniem regularnym!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Źródło musi być ciągiem zapytania, na przykład: rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Reguła z tym samym źródłem, hostem źródłowym i typem dopasowania już istnieje.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Nieznany typ dopasowania!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Nieznana akcja!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Cel jest wymagany dla przekierowań 301 i 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Cel nie może przekraczać 2048 znaków!]]></value>
+	</definition>
+</definitions>

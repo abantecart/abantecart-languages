@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Доставка]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Успішно: Ви змінили спосіб доставки FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[Ключ API FedEx:<br /><span class="help">Введіть ключ API для вибраного середовища.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[Секретний ключ FedEx:<br /><span class="help">Введіть секретний ключ для вибраного середовища.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Номер облікового запису:<br /><span class="help">Введіть призначений вам номер облікового запису FedEx, обов’язкове поле.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Адреса:<br /><span class="help">Адреса відправлення зі вулиці.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[Місто:<br /><span class="help">Місто відправлення.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Штат:<br /><span class="help">Штат або провінція відправлення (дві літери). Обов’язково для США та Канади.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[Поштовий індекс:<br /><span class="help">Відправлення з поштового індексу.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Країна:<br /><span class="help">Країна відправлення (дві літери).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Тип пропозиції:<br /><span class="help">Пропозиція для житлової або комерційної доставки.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Житловий]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Комерційний]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[Додаткові збори:<br /><span class="help">Додатковий збір, що застосовується до розрахунку FedEx.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FEDEX Перший нічний сервіс]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX Пріоритетна доставка наступного дня]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX Стандартна нічна доставка]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX за 2 дні]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX Експрес Савер]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX Наземна доставка / Доставка додому]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Попередження: Ви не маєте дозволу змінювати спосіб доставки FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Створіть проєкт із доступом до API тарифів і термінів доставки на <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">порталі розробників FedEx</a>. Використовуйте ключ API, секретний ключ і номер облікового запису для вибраного середовища пісочниці або виробничого середовища. Див. довідку розширення, щоб ознайомитися з покроковими інструкціями з налаштування.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Тестовий режим:<br /><span class="help">Використовувати робочий чи тестовий сервер шлюзу?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Так]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Ні]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Перевірте підключення:<span class="help">Ви можете перевірити, чи правильні введені вами облікові дані API.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Тест]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[З’єднання успішне, облікові дані API налаштовано правильно.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Помилка! Будь ласка, перевірте, чи розширення увімкнене.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Клас податку:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- None ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Місцезнаходження:<br /><span class="help">Показувати FedEx лише для адрес із вибраного місцезнаходження.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Усі місцезнаходження]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Порядок сортування:]]></value>
+	</definition>
+</definitions>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Doprava]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Úspešne: Upravil(a) ste dopravu FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[Kľúč API FedEx:<br /><span class="help">Zadajte kľúč API pre vybraté prostredie.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[Tajný kľúč FedEx:<br /><span class="help">Zadajte tajný kľúč pre vybrané prostredie.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Číslo účtu:<br /><span class="help">Zadajte číslo účtu FedEx, ktoré vám bolo pridelené. Je povinné.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Adresa:<br /><span class="help">Dodacia adresa ulice.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[Mesto:<br /><span class="help">Odosielanie z mesta.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Štát:<br /><span class="help">Štát alebo provincia, odkiaľ sa zásielka odosiela (dve písmená). Povinné pre USA a Kanadu.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[PSČ:<br /><span class="help">Odosiela sa z PSČ.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Krajina:<br /><span class="help">Krajina, z ktorej sa odosiela (dve písmená).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Typ cenovej ponuky:<br /><span class="help">Cenová ponuka pre doručenie do domácnosti alebo pre komerčné doručenie.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Rezidenčný]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Komerčný]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[Dodatočné poplatky:<br /><span class="help">Dodatočný poplatok účtovaný k cenovej ponuke spoločnosti FedEx.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FEDEX First Overnight]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX prioritné doručenie cez noc]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX štandardné doručenie cez noc]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX 2. deň]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX expresný Saver]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX Pozemná preprava / Doručenie domov]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Upozornenie: Nemáte oprávnenie upravovať spôsob dopravy FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Vytvorte projekt s prístupom k rozhraniu API pre sadzby a tranzitné časy na portáli <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">FedEx Developer Portal</a>. Použite kľúč API, tajný kľúč a číslo účtu pre vybrané testovacie alebo produkčné prostredie. Podrobný postup nastavenia nájdete v pomocníkovi rozšírenia.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Testovací režim:<br /><span class="help">Použiť živý alebo testovací server platobnej brány?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Áno]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Nie]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Otestujte svoje pripojenie:<span class="help">Môžete otestovať, či sú zadané prihlasovacie údaje API správne.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Testovanie]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[Pripojenie je úspešné a poverenia API sú správne nakonfigurované.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Chyba! Skontrolujte, či je rozšírenie zapnuté.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Daňová trieda:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- Žiadne ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Poloha:<br /><span class="help">Zobraziť FedEx iba pre adresy z vybranej polohy.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Všetky lokality]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Poradie zoradenia:]]></value>
+	</definition>
+</definitions>

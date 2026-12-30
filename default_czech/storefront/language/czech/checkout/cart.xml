@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <definitions>
 	<definition>
 		<key>heading_title</key>
@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Mezisoučet vaší objednávky překračuje maximální povolenou částku %s na jednu objednávku. Prosím, odstraňte některé položky z vašeho košíku!]]></value>
+		<value><![CDATA[Mezisoučet objednávky přesahuje maximální počet %s povolených na jednu objednávku. Odeberte prosím některé položky z košíku!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -111,6 +111,10 @@
 	<definition>
 		<key>error_file_extension</key>
 		<value><![CDATA[Pouze soubory s příponou(příponami) %s je(jsou) povoleno!]]></value>
+	</definition>
+	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Seznam povolených přípon souborů je prázdný!]]></value>
 	</definition>
 	<definition>
 		<key>error_min_file_size</key>

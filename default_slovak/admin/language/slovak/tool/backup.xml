@@ -49,6 +49,14 @@
 		<value><![CDATA[Varovanie: Nemáte oprávnenie upravovať zálohy!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Upozornenie: Databázu zo súboru SQL môžu obnoviť iba používatelia skupiny najvyšších správcov!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Upozornenie: Súbor SQL obsahuje zakázané alebo nepodporované príkazy. Obnovenie sa nevykonalo. Akceptujú sa iba výpisy so štruktúrou tabuliek a údajmi (záloha AbanteCart, mysqldump, phpMyAdmin). Podrobnosti:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Upozornenie: Prosím, nastavte, čo chcete zálohovať alebo importovať!]]></value>
 	</definition>

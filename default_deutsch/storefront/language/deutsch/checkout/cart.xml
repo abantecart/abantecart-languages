@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Der Zwischensummenbetrag Ihrer Bestellung überschreitet den maximal zulässigen Betrag von %s pro Bestellung. Bitte entfernen Sie einige Artikel aus Ihrem Warenkorb!]]></value>
+		<value><![CDATA[Der Zwischensummenbetrag Ihrer Bestellung überschreitet die maximal zulässige Anzahl von %s pro Bestellung. Bitte entfernen Sie einige Artikel aus Ihrem Warenkorb!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Nur Dateien mit der Erweiterung(en) %s sind erlaubt!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Liste zulässiger Dateierweiterungen ist leer!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
 		<value><![CDATA[Die minimale Dateigröße für den Upload beträgt %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[Maximale Dateigröße für den Upload ist %s Kb.]]></value>
+		<value><![CDATA[Die maximale Dateigröße für den Upload beträgt %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Die zulässige Produktmenge liegt unter der erforderlichen Mindestmenge. Die Menge wurde auf die Mindestmenge eingestellt.]]></value>
+		<value><![CDATA[Die zulässige Produktmenge liegt unter der erforderlichen Mindestmenge. Die Menge wurde auf den Mindestwert gesetzt.]]></value>
 	</definition>
 </definitions>

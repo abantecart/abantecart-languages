@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[귀하의 주문 소계 금액이 주문당 허용된 최대 금액 %s를 초과했습니다. 장바구니에서 일부 상품을 제거해 주세요!]]></value>
+		<value><![CDATA[주문 소계 금액이 주문당 허용되는 최대 %s개를 초과합니다. 장바구니에서 일부 상품을 삭제해 주세요!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[확장자가 %s인 파일만 허용됩니다!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[허용된 파일 확장자 목록이 비어 있습니다!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[업로드를 위한 최소 파일 크기는 %s Kb입니다.]]></value>
+		<value><![CDATA[업로드할 수 있는 최소 파일 크기는 %s Kb입니다.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[업로드 가능한 최대 파일 크기는 %s Kb입니다.]]></value>
+		<value><![CDATA[업로드할 수 있는 최대 파일 크기는 %sKB입니다.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[허용된 상품 수량이 최소 요구 수량보다 부족합니다. 수량이 최소 수량으로 설정되었습니다.]]></value>
+		<value><![CDATA[허용된 상품 수량이 최소 요구 수량보다 적습니다. 수량을 최소 수량으로 설정했습니다.]]></value>
 	</definition>
 </definitions>

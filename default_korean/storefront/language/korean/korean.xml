@@ -265,6 +265,14 @@
 		<value><![CDATA[알림: 유지보수 모드가 켜져 있습니다.]]></value>
 	</definition>
 	<definition>
+		<key>text_system_check_notice</key>
+		<value><![CDATA[알림: 시스템 검사가 활성화되어 있어 애플리케이션 성능에 영향을 줍니다.]]></value>
+	</definition>
+	<definition>
+		<key>text_debug_notice</key>
+		<value><![CDATA[알림: 디버그 수준 2 이상이 활성화되어 있어 애플리케이션 성능에 영향을 줍니다.]]></value>
+	</definition>
+	<definition>
 		<key>text_act_on_behalf</key>
 		<value><![CDATA[알림: 고객 "%s"용 가장 모드, "%s"에 의해]]></value>
 	</definition>
@@ -337,6 +345,10 @@
 		<value><![CDATA[파일을 찾아보려면 클릭하세요]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[파일 "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB.]]></value>
+	</definition>
+	<definition>
 		<key>text_back_on_top</key>
 		<value><![CDATA[맨 위로 이동]]></value>
 	</definition>
@@ -371,5 +383,9 @@
 	<definition>
 		<key>warning_capslock</key>
 		<value><![CDATA[CapsLock이 켜져 있습니다!]]></value>
+	</definition>
+	<definition>
+		<key>text_best_match</key>
+		<value><![CDATA[가장 일치하는 항목]]></value>
 	</definition>
 </definitions>

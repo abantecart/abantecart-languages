@@ -49,6 +49,14 @@
 		<value><![CDATA[警告：您没有权限修改备份！]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[警告：只有顶级管理员组的用户才能从 SQL 文件恢复数据库！]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[警告：SQL 文件包含禁止或不支持的语句。未还原任何内容。仅接受包含表结构和数据的转储文件（AbanteCart 备份、mysqldump、phpMyAdmin）。详细信息：]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[警告：请设置您想要备份或导入的内容！]]></value>
 	</definition>

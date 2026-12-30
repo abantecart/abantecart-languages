@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[O valor subtotal do seu pedido excede o valor máximo de %s permitido por pedido. Por favor, remova alguns itens do seu carrinho!]]></value>
+		<value><![CDATA[O subtotal do seu pedido excede o número máximo de %s permitido por pedido. Remova alguns itens do seu carrinho!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,8 +113,12 @@
 		<value><![CDATA[Somente arquivos com extensão(s) %s são permitidos!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Lista de extensões de arquivo permitidas vazia!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[O tamanho mínimo do arquivo para upload é %s Kb.]]></value>
+		<value><![CDATA[O tamanho mínimo do arquivo para envio é %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[A quantidade permitida do produto está abaixo do mínimo exigido. A quantidade foi definida para o valor mínimo.]]></value>
+		<value><![CDATA[A quantidade permitida do produto está abaixo do mínimo exigido. A quantidade foi ajustada para a quantidade mínima.]]></value>
 	</definition>
 </definitions>

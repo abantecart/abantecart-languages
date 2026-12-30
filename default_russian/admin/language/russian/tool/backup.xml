@@ -49,6 +49,14 @@
 		<value><![CDATA[Внимание: Вы не имеете прав модифицировать резервные копии!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Предупреждение: восстановить базу данных из SQL-файла могут только пользователи группы главных администраторов!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Предупреждение: SQL-файл содержит запрещённые или неподдерживаемые инструкции. Ничего не было восстановлено. Принимаются только дампы со структурой таблиц и данными (резервная копия AbanteCart, mysqldump, phpMyAdmin). Подробности:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Внимание: Пожалуйста, выберите файл!]]></value>
 	</definition>

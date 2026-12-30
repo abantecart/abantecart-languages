@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Weiterleitungen]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID → ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Quelle]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Aktion]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Treffer]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Letzter Treffer]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Weiterleitung hinzufügen]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Weiterleitung bearbeiten]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Erfolg: Die Weiterleitung wurde gespeichert!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[Verweisende Domain oder Besucher-IP]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Exakt: Pfad oder SEO-Schlüsselwort]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Präfix: Der Pfad beginnt mit einer Quelle (der Rest des Pfads wird an das Ziel angehängt)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Regulärer Ausdruck: Verwenden Sie $1, $2 ... im Ziel]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Abfrage: Die Anfrage enthält alle Quellparameter]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Dauerhaft verschoben]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Gefunden (vorübergehend)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Verboten]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Nicht gefunden]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Nicht mehr verfügbar]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Übereinstimmungstyp]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Quelle<span class="help">Optional, wenn Quellhost festgelegt ist (die Regel gilt dann für jede URL). Pfad ohne Domain (/old-product), SEO-Schlüsselwort (old-product), Abfragezeichenfolge (rt=product/product&product_id=12) oder regulärer Ausdruck ohne Begrenzer (^/old/(.*)$). Ein regulärer Ausdruck mit einem maskierten Fragezeichen wird mit dem Pfad einschließlich Abfragezeichenfolge abgeglichen: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Quellhost<span class="help">Domain des HTTP-Referrers (der Website, von der der Besucher gekommen ist) oder IP-Adresse des Besuchers. Leer lassen, um die Regel auf jeden Besucher anzuwenden. Erforderlich, wenn Quelle und HTTP-Quellheader leer sind.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[HTTP-Quell-Header<span class="help">Header der Besucheranfrage im HTTP-Format, einer pro Zeile: <i>User-Agent: Googlebot</i>. Die Regel greift, wenn ALLE aufgeführten Header in der Anfrage vorhanden sind und den angegebenen Text enthalten (ohne Beachtung der Groß-/Kleinschreibung). Ohne Wert (<i>Accept-Language:</i>) wird nur geprüft, ob der Header vorhanden ist.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Die HTTP-Header der Quelle müssen dem HTTP-Format „Name: Wert“ entsprechen, ein Header pro Zeile, insgesamt höchstens 2048 Zeichen!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Aktion]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Ziel<span class="help">Relative (/new-product) oder absolute (https://example.com/new-product) URL. Erforderlich für 301 und 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Abfragezeichenfolge beibehalten<span class="help">Die ursprüngliche Abfragezeichenfolge an die Ziel-URL anhängen.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Priorität<span class="help">Regeln werden von niedrigem zu höherem Wert geprüft. Die erste zutreffende Regel wird angewendet.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Kommentar]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Treffer]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Letzter Treffer]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Warnung: Sie haben keine Berechtigung, Weiterleitungen zu ändern!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Weiterleitung wurde nicht gefunden.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Quelle, Quellhost oder HTTP-Header der Quelle ausfüllen. Die Quelle darf 2048 Zeichen nicht überschreiten!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Die Quelle ist kein gültiger regulärer Ausdruck!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Die Quelle muss eine Abfragezeichenfolge sein, zum Beispiel: rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Eine Regel mit derselben Quelle, demselben Quellhost und demselben Übereinstimmungstyp ist bereits vorhanden.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Unbekannter Übereinstimmungstyp!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Unbekannte Aktion!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Ziel ist für 301- und 302-Weiterleitungen erforderlich!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Das Ziel darf 2048 Zeichen nicht überschreiten!]]></value>
+	</definition>
+</definitions>

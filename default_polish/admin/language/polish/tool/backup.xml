@@ -49,6 +49,14 @@
 		<value><![CDATA[Ostrzeżenie: Nie masz uprawnień do modyfikowania kopii zapasowych!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Ostrzeżenie: Tylko użytkownicy z grupy głównego administratora mogą przywracać bazę danych z pliku SQL!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Ostrzeżenie: Plik SQL zawiera niedozwolone lub nieobsługiwane instrukcje. Nic nie zostało przywrócone. Akceptowane są tylko zrzuty zawierające strukturę tabel i dane (kopia zapasowa AbanteCart, mysqldump, phpMyAdmin). Szczegóły:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Ostrzeżenie: Proszę określić, co chcesz zarchiwizować lub zaimportować!]]></value>
 	</definition>

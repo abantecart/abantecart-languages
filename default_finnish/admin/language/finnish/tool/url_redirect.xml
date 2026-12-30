@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Uudelleenohjaukset]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[Tunnus]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Lähde]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Toiminto]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Tila]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Osumat]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Viimeisin osuma]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Lisää uudelleenohjaus]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Muokkaa uudelleenohjausta]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Onnistui: Uudelleenohjaus on tallennettu!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[viittaavan sivuston verkkotunnus tai vierailijan IP-osoite]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Tarkka: polku tai SEO-avainsana]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Etuliite: polku alkaa lähteellä (polun loppuosa lisätään kohteeseen)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Säännöllinen lauseke: käytä kohteessa arvoja $1, $2 ...]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Kysely: pyyntö sisältää kaikki lähdeparametrit]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Siirretty pysyvästi]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 löytynyt (väliaikainen)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Kielletty]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Ei löydy]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Poistettu pysyvästi]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Tila]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Vastaavuustyyppi]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Lähde<span class="help">Valinnainen, kun lähdepalvelin on asetettu (sääntö koskee silloin mitä tahansa URL-osoitetta). Polku ilman verkkotunnusta (/old-product), SEO-avainsana (old-product), kyselymerkkijono (rt=product/product&product_id=12) tai säännöllinen lauseke ilman erottimia (^/old/(.*)$). Kysymysmerkin sisältävä escapattu säännöllinen lauseke tarkistetaan polusta ja kyselymerkkijonosta: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Lähdeisäntä<span class="help">HTTP-viittaajan verkkotunnus (sivusto, jolta vierailija tuli) tai vierailijan IP-osoite. Jätä tyhjäksi, jos haluat soveltaa sääntöä kaikkiin vierailijoihin. Pakollinen, jos Source ja Source HTTP Headers ovat tyhjiä.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Lähteen HTTP-otsakkeet<span class="help">Vierailijan pyynnön otsakkeet HTTP-muodossa, yksi per rivi: <i>User-Agent: Googlebot</i>. Sääntö toimii, kun KAIKKI luetellut otsakkeet ovat mukana pyynnössä ja sisältävät annetun tekstin (kirjainkoosta riippumatta). Ilman arvoa (<i>Accept-Language:</i>) tarkistetaan vain otsakkeen olemassaolo.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Lähde-HTTP-otsakkeiden on oltava HTTP-muodossa ”Nimi: arvo”, yksi otsake riviä kohden, yhteensä enintään 2048 merkkiä!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Toiminto]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Kohde<span class="help">Suhteellinen (/new-product) tai absoluuttinen (https://example.com/new-product) URL-osoite. Pakollinen 301- ja 302-uudelleenohjauksille.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Säilytä kyselymerkkijono<span class="help">Lisää alkuperäinen kyselymerkkijono kohde-URL-osoitteeseen.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Prioriteetti<span class="help">Säännöt tarkistetaan pienemmästä arvosta suurempaan. Ensimmäistä täsmäävää sääntöä sovelletaan.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Kommentti]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Osumia]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Viimeisin osuma]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Varoitus: Sinulla ei ole oikeutta muokata uudelleenohjauksia!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Uudelleenohjausta ei löytynyt.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Täytä Lähde, Lähteen isäntä tai Lähteen HTTP-otsakkeet. Lähde saa olla enintään 2048 merkkiä!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Lähde ei ole kelvollinen säännöllinen lauseke!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Lähteen on oltava kyselymerkkijono, esimerkiksi rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Sääntö, jolla on sama lähde, lähdepalvelin ja vastaavuustyyppi, on jo olemassa.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Tuntematon vastaavuustyyppi!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Tuntematon toiminto!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Kohde vaaditaan 301- ja 302-uudelleenohjauksissa!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Kohde ei saa ylittää 2048 merkkiä!]]></value>
+	</definition>
+</definitions>

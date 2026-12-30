@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Szállítás]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Siker: Módosította a FEDEX szállítási módot!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[FedEx API-kulcs:<br /><span class="help">Adja meg a kiválasztott környezet API-kulcsát.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[FedEx titkos kulcs:<br /><span class="help">Adja meg a kiválasztott környezet titkos kulcsát.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Számlaszám:<br /><span class="help">Adja meg a FedEx által Önnek kiosztott számlaszámot, kötelező.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Cím:<br /><span class="help">Szállítási cím.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[Város:<br /><span class="help">Szállítás feladási városa.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Állam:<br /><span class="help">Feladás helye szerinti állam vagy tartomány (két betű). Az Egyesült Államokban és Kanadában kötelező.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[Irányítószám:<br /><span class="help">Feladás helye szerinti irányítószám.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Ország:<br /><span class="help">Szállítás országa (két betű).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Árajánlat típusa:<br /><span class="help">Lakossági vagy kereskedelmi szállításra vonatkozó árajánlat.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Lakó-]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Kereskedelmi]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[További díjak:<br /><span class="help">A FedEx árajánlathoz hozzáadott további díj.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FEDEX Első éjszakai kézbesítés]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX kiemelt másnapi kézbesítés]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX Normál éjszakai kézbesítés]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX 2. nap]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX expressz kézbesítés, kedvező áron]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX földi szállítás / házhoz szállítás]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Figyelmeztetés: Nincs jogosultsága a FEDEX szállítás módosításához!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Hozzon létre egy projektet a Díjak és szállítási idők API-hoz való hozzáféréssel a <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">FedEx fejlesztői portálon</a>. Használja a kiválasztott sandbox- vagy éles környezet API-kulcsát, titkos kulcsát és ügyfélszámát. A részletes beállítási útmutatót a bővítmény súgójában találja.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Tesztmód:<br /><span class="help">Az éles vagy a tesztátjáró-szervert használja?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Igen]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Nem]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Teszteld a kapcsolatot:<span class="help">Ellenőrizheted, hogy a megadott API-hitelesítő adatok helyesek-e.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Teszt]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[A kapcsolat sikeres, és az API-hitelesítő adatok megfelelően vannak beállítva.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Hiba! Kérjük, ellenőrizze, hogy a bővítmény be van-e kapcsolva.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Adóosztály:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- Nincs ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Helyszín:<br /><span class="help">A FedEx megjelenítése csak a kiválasztott helyszínről származó címek esetén.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Minden helyszín]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Rendezési sorrend:]]></value>
+	</definition>
+</definitions>

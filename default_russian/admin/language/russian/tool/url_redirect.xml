@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Перенаправления]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[Идентификатор]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Источник]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Действие]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Статус]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Попадания]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Последнее попадание]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Добавить перенаправление]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Редактировать перенаправление]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Успешно: перенаправление сохранено!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[домен источника перехода или IP-адрес посетителя]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Точно: путь или SEO-ключевое слово]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Префикс: путь начинается с источника (оставшаяся часть пути добавляется к целевому пути)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Регулярное выражение: используйте $1, $2 ... в целевом значении]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Запрос: запрос содержит все исходные параметры]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Перемещено навсегда]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Найдено (временно)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Доступ запрещён]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Не найдено]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Ресурс удалён]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Статус]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Тип соответствия]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Источник<span class="help">Необязательно, если задан исходный хост (тогда правило применяется к любому URL). Путь без домена (/old-product), SEO-ключевое слово (old-product), строка запроса (rt=product/product&product_id=12) или регулярное выражение без разделителей (^/old/(.*)$). Регулярное выражение с экранированным вопросительным знаком проверяется для пути вместе со строкой запроса: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Исходный хост<span class="help">Домен HTTP-реферера (сайта, с которого пришёл посетитель) или IP-адрес посетителя. Оставьте пустым, чтобы применить правило к любому посетителю. Обязательное поле, если поля «Источник» и «Заголовки HTTP источника» пусты.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Исходные HTTP-заголовки<span class="help">Заголовки запроса посетителя в формате HTTP, по одному в строке: <i>User-Agent: Googlebot</i>. Правило срабатывает, когда ВСЕ перечисленные заголовки присутствуют в запросе и содержат указанный текст (без учета регистра). Если значение не указано (<i>Accept-Language:</i>), проверяется только наличие заголовка.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Исходные HTTP-заголовки должны быть в формате HTTP «Имя: значение», по одному заголовку в строке, всего не более 2048 символов!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Действие]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Назначение<span class="help">Относительный (/new-product) или абсолютный (https://example.com/new-product) URL. Обязательно для 301 и 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Сохранить строку запроса<span class="help">Добавить исходную строку запроса к целевому URL.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Приоритет<span class="help">Правила проверяются от меньшего значения к большему. Применяется первое совпавшее правило.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Комментарий]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Переходы]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Последнее попадание]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Предупреждение: У вас нет разрешения на изменение перенаправлений!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Перенаправление не найдено.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Заполните поля «Источник», «Хост источника» или «HTTP-заголовки источника». Источник не должен превышать 2048 символов!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Источник не является допустимым регулярным выражением!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Источник должен быть строкой запроса, например, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Правило с таким же источником, хостом источника и типом соответствия уже существует.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Неизвестный тип совпадения!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Неизвестное действие!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Цель обязательна для перенаправлений 301 и 302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Цель не должна превышать 2048 символов!]]></value>
+	</definition>
+</definitions>

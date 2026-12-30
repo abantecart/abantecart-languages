@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Din beställnings delsumma överskrider det maximala beloppet på %s per beställning. Ta bort några varor från din kundvagn!]]></value>
+		<value><![CDATA[Delsumman för din beställning överskrider det högsta antalet %s som tillåts per beställning. Ta bort några artiklar från din kundvagn!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Endast filer med filändelse(r) %s är tillåtna!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Listan över tillåtna filändelser är tom!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[Minsta filstorlek för uppladdning är %s Kb.]]></value>
+		<value><![CDATA[Den minsta filstorleken för uppladdning är %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[Maximal filstorlek för uppladdning är %s Kb.]]></value>
+		<value><![CDATA[Den maximala filstorleken för uppladdning är %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Tillåten produktkvantitet understiger minimikravet. Kvantiteten har satts till det minsta tillåtna.]]></value>
+		<value><![CDATA[Tillåtet antal för produkten är lägre än det minsta tillåtna. Antalet har ställts in på minsta möjliga mängd.]]></value>
 	</definition>
 </definitions>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Redirections]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Source]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Action]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Statut]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Clics]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Dernier accès]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Ajouter une redirection]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Modifier la redirection]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Succès : la redirection a été enregistrée !]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[domaine référent ou adresse IP du visiteur]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Exact : chemin ou mot-clé SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Préfixe : le chemin commence par une source (le reste du chemin est ajouté à la cible)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Expression régulière : utilisez $1, $2 ... dans la cible]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Requête : la demande contient tous les paramètres sources]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Déplacée de façon permanente]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Trouvé (temporairement)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Interdit]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Introuvable]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Expiré]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Statut]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Type de correspondance]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Source<span class="help">Facultatif lorsque l’hôte source est défini (la règle s’applique alors à n’importe quelle URL). Chemin sans domaine (/old-product), mot-clé SEO (old-product), chaîne de requête (rt=product/product&product_id=12) ou expression régulière sans délimiteurs (^/old/(.*)$). Une expression régulière avec un point d’interrogation échappé est vérifiée par rapport au chemin avec la chaîne de requête : ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Hôte source<span class="help">Domaine du référent HTTP (le site d’où vient le visiteur) ou adresse IP du visiteur. Laissez vide pour appliquer la règle à tous les visiteurs. Obligatoire si Source et En-têtes HTTP source sont vides.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[En-têtes HTTP de la source<span class="help">En-têtes de la requête du visiteur au format HTTP, un par ligne : <i>User-Agent: Googlebot</i>. La règle s’applique lorsque TOUS les en-têtes répertoriés sont présents dans la requête et contiennent le texte indiqué (sans distinction entre majuscules et minuscules). Sans valeur (<i>Accept-Language:</i>), seule la présence de l’en-tête est vérifiée.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Les en-têtes HTTP de la source doivent respecter le format HTTP « Nom : valeur », un en-tête par ligne, jusqu’à 2048 caractères au total !]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Action]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Cible<span class="help">URL relative (/new-product) ou absolue (https://example.com/new-product). Obligatoire pour les redirections 301 et 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Conserver la chaîne de requête<span class="help">Ajouter la chaîne de requête d’origine à l’URL cible.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Priorité<span class="help">Les règles sont vérifiées de la valeur la plus faible à la plus élevée. La première règle correspondante est appliquée.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Commentaire]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Clics]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Dernière visite]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Avertissement : vous n’avez pas l’autorisation de modifier les redirections !]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Redirection introuvable.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Renseignez la source, l’hôte source ou les en-têtes HTTP source. La source ne doit pas dépasser 2048 caractères !]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[La source n’est pas une expression régulière valide !]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[La source doit être une chaîne de requête, par exemple, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Une règle avec la même source, le même hôte source et le même type de correspondance existe déjà.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Type de correspondance inconnu !]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Action inconnue !]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[La cible est obligatoire pour les redirections 301 et 302 !]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[La cible ne doit pas dépasser 2048 caractères !]]></value>
+	</definition>
+</definitions>

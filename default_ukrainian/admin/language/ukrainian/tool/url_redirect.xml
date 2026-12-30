@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Перенаправлення]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID → ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Джерело]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Дія]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Статус]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Перегляди]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Останнє влучання]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Додати переспрямування]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Редагувати перенаправлення]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Успіх: перенаправлення збережено!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[домен реферера або IP-адреса відвідувача]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Точний: шлях або SEO-ключове слово]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Префікс: шлях починається з джерела (решта шляху додається до цільового шляху)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Регулярний вираз: використовуйте $1, $2 ... у цільовому тексті]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Запит: запит містить усі вихідні параметри]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Переміщено назавжди]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Знайдено (тимчасово)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Заборонено]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Не знайдено]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Ресурс видалено]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Статус]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Тип збігу]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Джерело<span class="help">Необов’язково, якщо вказано хост джерела (тоді правило застосовується до будь-якої URL-адреси). Шлях без домену (/old-product), SEO-ключове слово (old-product), рядок запиту (rt=product/product&product_id=12) або регулярний вираз без роздільників (^/old/(.*)$). Регулярний вираз з екранованим знаком питання перевіряється для шляху разом із рядком запиту: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Вихідний хост<span class="help">Домен HTTP-реферера (сайту, з якого перейшов відвідувач) або IP-адреса відвідувача. Залиште порожнім, щоб застосувати правило до будь-якого відвідувача. Обов’язкове поле, якщо поля «Джерело» та «Заголовки HTTP джерела» порожні.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Заголовки HTTP запиту<span class="help">Заголовки запиту відвідувача у форматі HTTP, по одному в рядку: <i>User-Agent: Googlebot</i>. Правило спрацьовує, коли всі перелічені заголовки присутні в запиті та містять вказаний текст (без урахування регістру). Якщо значення не вказано (<i>Accept-Language:</i>), перевіряється лише наявність заголовка.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Заголовки джерела HTTP мають бути у форматі HTTP «Назва: значення», по одному заголовку в рядку, загалом не більше ніж 2048 символів!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Дія]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Цільова URL-адреса<span class="help">Відносна (/new-product) або абсолютна (https://example.com/new-product) URL-адреса. Обов’язково для 301 і 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Зберегти рядок запиту<span class="help">Додати оригінальний рядок запиту до цільової URL-адреси.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Пріоритет<span class="help">Правила перевіряються від меншого до більшого значення. Застосовується перше відповідне правило.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Коментар]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Відвідування]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Останнє натискання]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Попередження: Ви не маєте дозволу змінювати перенаправлення!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Переспрямування не знайдено.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Заповніть джерело, хост джерела або HTTP-заголовки джерела. Джерело не повинно перевищувати 2048 символів!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Джерело не є допустимим регулярним виразом!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Джерело має бути рядком запиту, наприклад, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Правило з таким самим джерелом, хостом джерела та типом зіставлення вже існує.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Невідомий тип збігу!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Невідома дія!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Для переспрямувань 301 і 302 потрібно вказати ціль!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Ціль не повинна перевищувати 2048 символів!]]></value>
+	</definition>
+</definitions>

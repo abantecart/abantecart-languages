@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Tilauksesi välisumma ylittää tilauksessa sallitun enimmäismäärän %s. Poista ostoskoristasi joitakin tuotteita!]]></value>
+		<value><![CDATA[Tilauksesi välisumma ylittää tilauskohtaisen %s-enimmäismäärän. Poista tuotteita ostoskoristasi!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,8 +113,12 @@
 		<value><![CDATA[Vain tiedostot, joiden tiedostopääte(et) on %s, ovat sallittuja!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Tyhjien tiedostopäätteiden luettelo on sallittu!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[Tiedoston minimikoko lähetystä varten on %s Kt.]]></value>
+		<value><![CDATA[Latauksen vähimmäistiedostokoko on %s Kt.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Sallitun tuotteen määrä on alle vaaditun vähimmäismäärän. Määräksi asetettiin vähimmäismäärä.]]></value>
+		<value><![CDATA[Sallittu tuotteen määrä on alle vaaditun vähimmäismäärän. Määräksi asetettiin vähimmäismäärä.]]></value>
 	</definition>
 </definitions>

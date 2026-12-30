@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Le montant du sous-total de votre commande dépasse le montant maximum de %s autorisé par commande. Veuillez retirer certains articles de votre panier !]]></value>
+		<value><![CDATA[Le montant du sous-total de votre commande dépasse le nombre maximal de %s autorisé par commande. Veuillez retirer quelques articles de votre panier !]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Seuls les fichiers avec extension(s) %s sont autorisés !]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[La liste des extensions de fichiers autorisées est vide !]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
-		<value><![CDATA[La taille minimale du fichier pour le téléversement est de %s Ko.]]></value>
+		<value><![CDATA[La taille minimale du fichier à téléverser est de %s Ko.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[La taille maximale du fichier à télécharger est de %s Kb.]]></value>
+		<value><![CDATA[La taille maximale du fichier à téléverser est de %s Ko.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[La quantité autorisée du produit est inférieure au minimum requis. La quantité a été fixée au minimum requis.]]></value>
+		<value><![CDATA[La quantité autorisée pour le produit est inférieure au minimum requis. La quantité a été réglée au minimum.]]></value>
 	</definition>
 </definitions>

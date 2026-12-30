@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[הפניות מחדש]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[מזהה]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[מקור]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[פעולה]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[סטטוס]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[כניסות]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[פגיעה אחרונה]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[הוסף הפניה מחדש]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[עריכת הפניה מחדש]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[הצלחה: ההפניה נשמרה!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[דומיין המפנה או כתובת ה-IP של המבקר]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[מדויק: נתיב או מילת מפתח SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[קידומת: הנתיב מתחיל במקור (שאר הנתיב מצורף ליעד)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[ביטוי רגולרי: השתמשו ב־$1, ב־$2 ... ביעד]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[שאילתה: הבקשה מכילה את כל פרמטרי המקור]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 הועבר לצמיתות]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 נמצא (זמני)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 אסור]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 לא נמצא]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 המשאב הוסר]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[סטטוס]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[סוג התאמה]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[מקור<span class="help">אופציונלי כאשר מוגדר מארח מקור (הכלל חל אז על כל כתובת URL). נתיב ללא דומיין (/old-product), מילת מפתח לקידום אתרים (old-product), מחרוזת שאילתה (rt=product/product&product_id=12) או ביטוי רגולרי ללא תוחמים (^/old/(.*)$). ביטוי רגולרי עם סימן שאלה שעבר escaping נבדק מול הנתיב יחד עם מחרוזת השאילתה: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[מארח מקור<span class="help">הדומיין של המפנה ב-HTTP (האתר שממנו הגיע המבקר) או כתובת ה-IP של המבקר. השאירו ריק כדי להחיל את הכלל על כל מבקר. נדרש אם מקור וכותרות HTTP של המקור ריקים.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[כותרות HTTP של המקור<span class="help">כותרות בקשת המבקר בפורמט HTTP, אחת בכל שורה: <i>User-Agent: Googlebot</i>. הכלל פועל כאשר כל הכותרות הרשומות קיימות בבקשה ומכילות את הטקסט הנתון (ללא הבחנה בין אותיות גדולות לקטנות). ללא ערך (<i>Accept-Language:</i>) נבדקת רק נוכחות הכותרת.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[כותרות HTTP של המקור חייבות להיות בפורמט HTTP ‏"שם: ערך", כותרת אחת בכל שורה, עד 2048 תווים בסך הכול!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[פעולה]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[יעד<span class="help">כתובת URL יחסית (/new-product) או מוחלטת (https://example.com/new-product). נדרשת עבור 301 ו-302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[שמור מחרוזת שאילתה<span class="help">הוסף את מחרוזת השאילתה המקורית לכתובת ה-URL של היעד.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[עדיפות<span class="help">הכללים נבדקים מהערך הנמוך לגבוה. הכלל הראשון שתואם מוחל.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[תגובה]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[כניסות]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[הפגיעה האחרונה]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[אזהרה: אין לך הרשאה לשנות הפניות!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[ההפניה מחדש לא נמצאה.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[יש למלא את מקור, מארח המקור או כותרות HTTP של המקור. המקור לא יעלה על 2048 תווים!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[המקור אינו ביטוי רגולרי תקין!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[המקור חייב להיות מחרוזת שאילתה, לדוגמה, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[כבר קיימת כלל עם אותו מקור, מארח מקור וסוג התאמה.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[סוג התאמה לא ידוע!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[פעולה לא ידועה!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[יעד נדרש עבור הפניות 301 ו-302!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[היעד לא יכול לחרוג מ־2048 תווים!]]></value>
+	</definition>
+</definitions>

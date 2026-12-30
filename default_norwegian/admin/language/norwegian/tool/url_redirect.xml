@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Omdirigeringer]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Kilde]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Handling]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Treff]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Siste treff]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Legg til omdirigering]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Rediger omdirigering]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Suksess: Omdirigeringen er lagret!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[refererdomene eller besøkendes IP]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Eksakt: bane eller SEO-nøkkelord]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefiks: banen starter med en kilde (resten av banen legges til målet)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Regulært uttrykk: bruk $1, $2 ... i målet]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Spørring: forespørselen inneholder alle kildeparametere]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Flyttet permanent]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Funnet (midlertidig)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Forbudt]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Ikke funnet]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Borte]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Samsvartype]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Kilde<span class="help">Valgfritt når kildevert er angitt (regelen gjelder da for alle URL-er). Bane uten domene (/old-product), SEO-nøkkelord (old-product), spørringsstreng (rt=product/product&product_id=12) eller regulært uttrykk uten skilletegn (^/old/(.*)$). Et regulært uttrykk med et escaped spørsmålstegn kontrolleres mot banen med spørringsstrengen: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Kildevert<span class="help">Domenet til HTTP-henviseren (nettstedet den besøkende kom fra) eller IP-adressen til den besøkende. La stå tomt for å bruke regelen på alle besøkende. Påkrevd hvis Kilde og HTTP-hoder for kilde er tomme.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Kilde-HTTP-headere<span class="help">Besøkerens forespørselshoder i HTTP-format, ett per linje: <i>User-Agent: Googlebot</i>. Regelen gjelder når ALLE oppførte headere finnes i forespørselen og inneholder den angitte teksten (uten hensyn til store og små bokstaver). Uten en verdi (<i>Accept-Language:</i>) kontrolleres bare om headeren finnes.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[HTTP-hoder for kilden må være i HTTP-formatet «Navn: verdi», én header per linje, opptil 2048 tegn totalt!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Handling]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Mål<span class="help">Relativ (/new-product) eller absolutt (https://example.com/new-product) URL. Påkrevd for 301 og 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Behold spørringsstreng<span class="help">Legg til den opprinnelige spørringsstrengen i mål-URL-en.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Prioritet<span class="help">Reglene sjekkes fra lavere til høyere verdi. Den første regelen som samsvarer, brukes.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Kommentar]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Treff]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Siste treff]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Advarsel: Du har ikke tillatelse til å endre omdirigeringer!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Omdirigeringen ble ikke funnet.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Fyll ut kilde, kildevert eller HTTP-hoder for kilde. Kilden kan ikke overstige 2048 tegn!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Kilden er ikke et gyldig regulært uttrykk!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Kilden må være en spørringsstreng, for eksempel rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[En regel med samme kilde, kildevert og samsvarstype finnes allerede.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Ukjent samsvarstype!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Ukjent handling!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Mål er påkrevd for 301- og 302-viderekoblinger!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Målet må ikke overstige 2048 tegn!]]></value>
+	</definition>
+</definitions>

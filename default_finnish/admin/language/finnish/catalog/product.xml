@@ -246,19 +246,19 @@
 	</definition>
 	<definition>
 		<key>entry_length</key>
-		<value><![CDATA[Product package length: <span class="help">Pakkauksen mitat viittaavat laatikon, pussin tai paketin kokoon, jossa tuotteesi lähetetään</span>]]></value>
+		<value><![CDATA[Pituus: <span class="help">Pakkauksen mitat tarkoittavat sen laatikon, pussin tai paketin kokoa, jossa tuotteesi toimitetaan</span>]]></value>
 	</definition>
 	<definition>
 		<key>entry_width</key>
-		<value><![CDATA[Tuotepakkauksen leveys: <span class="help">Paketin mitat viittaavat laatikon, pussin tai lähetyspaketin kokoon, jossa tuotteesi lähetetään</span>]]></value>
+		<value><![CDATA[Leveys: <span class="help">Pakkauksen mitat viittaavat laatikon, pussin tai paketin kokoon, jossa tuotteesi toimitetaan</span>]]></value>
 	</definition>
 	<definition>
 		<key>entry_height</key>
-		<value><![CDATA[Tuotteen pakkauksen korkeus:<span class="help">Pakkauksen mitat viittaavat laatikon, pussin tai paketin kokoon, jossa tuotteesi lähetetään.</span>]]></value>
+		<value><![CDATA[Korkeus:<span class="help">Pakkauksen mitat viittaavat sen laatikon, pussin tai paketin kokoon, jossa tuotteesi toimitetaan</span>]]></value>
 	</definition>
 	<definition>
-		<key>entry_dimension</key>
-		<value><![CDATA[Mitat (L x W x H):]]></value>
+		<key>entry_dimensions</key>
+		<value><![CDATA[Mitat (P x L x K):]]></value>
 	</definition>
 	<definition>
 		<key>entry_image</key>
@@ -663,5 +663,57 @@
 	<definition>
 		<key>text_fixed_amount_off</key>
 		<value><![CDATA[Kiinteä alennus]]></value>
+	</definition>
+	<definition>
+		<key>text_product_mentions</key>
+		<value><![CDATA[Maininnat]]></value>
+	</definition>
+	<definition>
+		<key>text_mentions_storefront</key>
+		<value><![CDATA[Verkkokauppa-asiakaspuoli]]></value>
+	</definition>
+	<definition>
+		<key>text_mentions_admin</key>
+		<value><![CDATA[Ylläpitäjä]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_product</key>
+		<value><![CDATA[Tuotesivu]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_product_category</key>
+		<value><![CDATA[Tuotesivu kategoriassa]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_manufacturer</key>
+		<value><![CDATA[Brändi]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_categories</key>
+		<value><![CDATA[Kategoriat]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_collections</key>
+		<value><![CDATA[Kokoelmat]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_contents</key>
+		<value><![CDATA[Sisältösivut]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_listing_blocks</key>
+		<value><![CDATA[Mukautetut lohkot]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_banner_blocks</key>
+		<value><![CDATA[Banner-lohkot]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_banners</key>
+		<value><![CDATA[Bannerit]]></value>
+	</definition>
+	<definition>
+		<key>text_mention_reviews</key>
+		<value><![CDATA[Arvostelut]]></value>
 	</definition>
 </definitions>

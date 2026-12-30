@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[重定向]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID → 编号]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[来源]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[操作]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[状态]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[点击量]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[最后命中]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[添加重定向]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[编辑重定向]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[成功：重定向已保存！]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[引荐域名或访客 IP]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[完全匹配：路径或 SEO 关键词]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[前缀：路径以源路径开头（路径的其余部分会附加到目标路径）]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[正则表达式：在目标中使用 $1、$2……]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[查询：请求包含所有源参数]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 永久移动]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 已找到（临时）]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 禁止访问]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 未找到]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 已永久移除]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[状态]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[匹配类型]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[来源<span class="help">设置来源主机时可选（此时规则适用于任何 URL）。不带域名的路径（/old-product）、SEO 关键词（old-product）、查询字符串（rt=product/product&product_id=12）或不带定界符的正则表达式（^/old/(.*)$）。包含转义问号的正则表达式会针对带查询字符串的路径进行匹配：^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[来源主机<span class="help">HTTP 引荐来源（访客来自的网站）的域名或访客的 IP 地址。留空则将规则应用于任何访客。如果来源和来源 HTTP 标头均为空，则此项为必填。</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[来源 HTTP 标头<span class="help">访客请求标头，采用 HTTP 格式，每行一个：<i>User-Agent: Googlebot</i>。当请求中存在所有列出的标头，且包含给定文本（不区分大小写）时，规则生效。若无值（<i>Accept-Language:</i>），则仅检查标头是否存在。</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[源 HTTP 标头必须采用 HTTP 格式“名称：值”，每行一个标头，总长度最多 2048 个字符！]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[操作]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[目标<span class="help">相对 URL（/new-product）或绝对 URL（https://example.com/new-product）。301 和 302 必填。</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[保留查询字符串<span class="help">将原始查询字符串附加到目标 URL。</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[优先级<span class="help">规则按值从低到高进行检查。第一个匹配的规则将被应用。</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[评论]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[点击量]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[最后一次命中]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[警告：您没有权限修改重定向！]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[未找到重定向。]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[请填写来源、来源主机或来源 HTTP 标头。来源不得超过 2048 个字符！]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[源不是有效的正则表达式！]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[来源必须是查询字符串，例如，rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[已存在具有相同来源、来源主机和匹配类型的规则。]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[未知的匹配类型！]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[未知操作！]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[301 和 302 重定向必须设置目标！]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[目标不得超过 2048 个字符！]]></value>
+	</definition>
+</definitions>

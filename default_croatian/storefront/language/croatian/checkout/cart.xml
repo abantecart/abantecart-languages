@@ -1,4 +1,4 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <definitions>
 	<definition>
 		<key>heading_title</key>
@@ -98,7 +98,7 @@
 	</definition>
 	<definition>
 		<key>error_order_maximum</key>
-		<value><![CDATA[Iznos međuzbroja vaše narudžbe prelazi maksimalni iznos od %s dopušten po narudžbi. Molimo uklonite neke stavke iz vaše košarice!]]></value>
+		<value><![CDATA[Međuzbroj vaše narudžbe premašuje najveći broj od %s dopuštenih po narudžbi. Uklonite neke stavke iz košarice!]]></value>
 	</definition>
 	<definition>
 		<key>error_empty_file_data</key>
@@ -113,12 +113,16 @@
 		<value><![CDATA[Dozvoljene su samo datoteke s ekstenzijom(i) %s!]]></value>
 	</definition>
 	<definition>
+		<key>error_empty_file_extension</key>
+		<value><![CDATA[Popis dopuštenih datotečnih ekstenzija je prazan!]]></value>
+	</definition>
+	<definition>
 		<key>error_min_file_size</key>
 		<value><![CDATA[Minimalna veličina datoteke za prijenos je %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>error_max_file_size</key>
-		<value><![CDATA[Maksimalna veličina datoteke za učitavanje je %s Kb.]]></value>
+		<value><![CDATA[Maksimalna veličina datoteke za prijenos je %s Kb.]]></value>
 	</definition>
 	<definition>
 		<key>text_coupon_success</key>
@@ -134,6 +138,6 @@
 	</definition>
 	<definition>
 		<key>error_quantity_minimum</key>
-		<value><![CDATA[Dozvoljena količina proizvoda je ispod minimalno potrebne količine. Količina je postavljena na minimalnu vrijednost.]]></value>
+		<value><![CDATA[Dopuštena količina proizvoda manja je od minimalno potrebne. Količina je postavljena na minimalnu vrijednost.]]></value>
 	</definition>
 </definitions>

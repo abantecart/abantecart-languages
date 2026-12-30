@@ -265,6 +265,14 @@
 		<value><![CDATA[注意：维护模式已开启。]]></value>
 	</definition>
 	<definition>
+		<key>text_system_check_notice</key>
+		<value><![CDATA[注意：系统检查已启用，这会影响应用程序性能。]]></value>
+	</definition>
+	<definition>
+		<key>text_debug_notice</key>
+		<value><![CDATA[注意：已启用 2 级或更高级别的调试，这会影响应用程序性能。]]></value>
+	</definition>
+	<definition>
 		<key>text_act_on_behalf</key>
 		<value><![CDATA[注意：客户“%s”的模拟模式，由“%s”执行]]></value>
 	</definition>
@@ -337,6 +345,10 @@
 		<value><![CDATA[点击浏览文件]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[文件“{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB】【。]]></value>
+	</definition>
+	<definition>
 		<key>text_back_on_top</key>
 		<value><![CDATA[返回顶部]]></value>
 	</definition>
@@ -371,5 +383,9 @@
 	<definition>
 		<key>warning_capslock</key>
 		<value><![CDATA[大写锁定已开启！]]></value>
+	</definition>
+	<definition>
+		<key>text_best_match</key>
+		<value><![CDATA[最佳匹配]]></value>
 	</definition>
 </definitions>

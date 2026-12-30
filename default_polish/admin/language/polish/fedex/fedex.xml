@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Wysyłka]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Sukces: Zmodyfikowano metodę wysyłki FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[Klucz API FedEx:<br /><span class="help">Wprowadź klucz API dla wybranego środowiska.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[Tajny klucz FedEx:<br /><span class="help">Wprowadź tajny klucz dla wybranego środowiska.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Numer konta:<br /><span class="help">Wprowadź przypisany Ci numer konta FedEx. Jest wymagany.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Adres:<br /><span class="help">Adres ulicy do wysyłki.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[Miasto:<br /><span class="help">Miasto, z którego wysyłana jest przesyłka.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Stan:<br /><span class="help">Stan lub prowincja nadania (dwie litery). Wymagane w przypadku USA i Kanady.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[Kod pocztowy:<br /><span class="help">Kod pocztowy nadawcy.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Kraj:<br /><span class="help">Kraj wysyłki (dwie litery).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Typ wyceny:<br /><span class="help">Wycena dostawy do domu lub firmy.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Mieszkalny]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Komercyjny]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[Dodatkowe opłaty:<br /><span class="help">Dodatkowa opłata doliczana do wyceny FedEx.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FEDEX Pierwsza przesyłka nocna]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX Priorytetowa dostawa nocna]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX Standard Overnight]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX 2. dzień]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX Express Saver]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX Ground / Dostawa do domu]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Ostrzeżenie: Nie masz uprawnień do modyfikowania wysyłki FEDEX!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Utwórz projekt z dostępem do interfejsu API Rates and Transit Times w <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">portalu deweloperskim FedEx</a>. Użyj klucza API, klucza tajnego i numeru konta dla wybranego środowiska testowego lub produkcyjnego. Szczegółową instrukcję konfiguracji znajdziesz w pomocy rozszerzenia.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Tryb testowy:<br /><span class="help">Użyć serwera bramki płatności działającego na żywo czy testowego?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Tak]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Nie]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Przetestuj połączenie:<span class="help">Możesz sprawdzić, czy wprowadzone dane uwierzytelniające API są prawidłowe.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Test po polsku]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[Połączenie nawiązano pomyślnie, a dane uwierzytelniające API są poprawnie skonfigurowane.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Błąd! Sprawdź, czy rozszerzenie jest WŁĄCZONE.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Klasa podatkowa:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- Brak ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Lokalizacja:<br /><span class="help">Pokaż FedEx tylko dla adresów z wybranej lokalizacji.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Wszystkie lokalizacje]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Kolejność sortowania:]]></value>
+	</definition>
+</definitions>

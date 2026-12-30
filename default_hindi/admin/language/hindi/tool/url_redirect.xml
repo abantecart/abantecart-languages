@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[रीडायरेक्ट्स]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[पहचान (ID)]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[स्रोत]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[कार्रवाई]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[स्थिति]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[हिट्स]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[अंतिम हिट]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[रीडायरेक्ट जोड़ें]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[रीडायरेक्ट संपादित करें]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[सफलता: रीडायरेक्ट सहेज लिया गया है!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[रेफ़रर डोमेन या विज़िटर IP]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[सटीक: पथ या SEO कीवर्ड]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[उपसर्ग: पथ एक स्रोत से शुरू होता है (पथ का शेष भाग लक्ष्य में जोड़ा जाता है)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[रेगुलर एक्सप्रेशन: लक्ष्य में $1, $2 ... का उपयोग करें]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[क्वेरी: अनुरोध में सभी स्रोत पैरामीटर शामिल हैं]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 स्थायी रूप से स्थानांतरित]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 मिला (अस्थायी)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 निषिद्ध]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 नहीं मिला]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 अनुपलब्ध]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[स्थिति]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[मिलान का प्रकार]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[स्रोत<span class="help">Source Host सेट होने पर वैकल्पिक (नियम तब किसी भी URL पर लागू होता है)। डोमेन के बिना पाथ (/old-product), SEO कीवर्ड (old-product), क्वेरी स्ट्रिंग (rt=product/product&product_id=12) या डिलिमिटर के बिना नियमित अभिव्यक्ति (^/old/(.*)$)। एस्केप किए गए प्रश्न चिह्न वाली नियमित अभिव्यक्ति को क्वेरी स्ट्रिंग के साथ पाथ पर जाँचा जाता है: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[स्रोत होस्ट<span class="help">HTTP रेफ़रर का डोमेन (वह साइट जहाँ से विज़िटर आया है) या विज़िटर का IP पता। किसी भी विज़िटर पर नियम लागू करने के लिए खाली छोड़ें। यदि स्रोत और स्रोत HTTP हेडर खाली हैं, तो यह आवश्यक है।</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[स्रोत HTTP हेडर<span class="help">HTTP फ़ॉर्मेट में विज़िटर के अनुरोध हेडर, प्रत्येक अलग पंक्ति में: <i>User-Agent: Googlebot</i>। नियम तब लागू होता है जब सूचीबद्ध सभी हेडर अनुरोध में मौजूद हों और उनमें दिया गया टेक्स्ट हो (अक्षरों के बड़े-छोटे रूप को अनदेखा करके)। बिना मान के (<i>Accept-Language:</i>) केवल हेडर की मौजूदगी जाँची जाती है।</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[स्रोत HTTP हेडर HTTP फ़ॉर्मेट "नाम: मान" में होने चाहिए, हर पंक्ति में एक हेडर, कुल 2048 अक्षरों तक!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[कार्रवाई]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[लक्ष्य<span class="help">सापेक्ष (/new-product) या निरपेक्ष (https://example.com/new-product) URL. 301 और 302 के लिए आवश्यक।</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[क्वेरी स्ट्रिंग बनाए रखें<span class="help">मूल क्वेरी स्ट्रिंग को लक्ष्य URL में जोड़ें।</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[प्राथमिकता<span class="help">नियमों की जाँच कम से अधिक मान के क्रम में की जाती है। सबसे पहले मेल खाने वाला नियम लागू होता है।</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[टिप्पणी]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[हिट्स]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[अंतिम हिट]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[चेतावनी: आपको रीडायरेक्ट में बदलाव करने की अनुमति नहीं है!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[रीडायरेक्ट नहीं मिला।]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[स्रोत, स्रोत होस्ट या स्रोत HTTP हेडर भरें। स्रोत 2048 वर्णों से अधिक नहीं होना चाहिए!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[स्रोत एक मान्य रेगुलर एक्सप्रेशन नहीं है!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[स्रोत एक क्वेरी स्ट्रिंग होना चाहिए, उदाहरण के लिए, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[समान स्रोत, स्रोत होस्ट और मिलान प्रकार वाला नियम पहले से मौजूद है।]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[अज्ञात मिलान प्रकार!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[अज्ञात कार्रवाई!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[301 और 302 रीडायरेक्ट के लिए लक्ष्य आवश्यक है!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[लक्ष्य 2048 अक्षरों से अधिक नहीं होना चाहिए!]]></value>
+	</definition>
+</definitions>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Preusmjeravanja]]></value>
+	</definition>
+	<definition>
+		<key>column_id</key>
+		<value><![CDATA[ID]]></value>
+	</definition>
+	<definition>
+		<key>column_source</key>
+		<value><![CDATA[Izvor]]></value>
+	</definition>
+	<definition>
+		<key>column_action</key>
+		<value><![CDATA[Radnja]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>column_hits</key>
+		<value><![CDATA[Pogoci]]></value>
+	</definition>
+	<definition>
+		<key>column_last_hit</key>
+		<value><![CDATA[Posljednji pogodak]]></value>
+	</definition>
+	<definition>
+		<key>text_add_redirect</key>
+		<value><![CDATA[Dodaj preusmjeravanje]]></value>
+	</definition>
+	<definition>
+		<key>text_edit_redirect</key>
+		<value><![CDATA[Uredi preusmjeravanje]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Uspješno: Preusmjeravanje je spremljeno!]]></value>
+	</definition>
+	<definition>
+		<key>text_any_host</key>
+		<value><![CDATA[referentna domena ili IP adresa posjetitelja]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_exact</key>
+		<value><![CDATA[Točno: putanja ili SEO ključna riječ]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_prefix</key>
+		<value><![CDATA[Prefiks: put počinje izvorom (ostatak puta dodaje se cilju)]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_regex</key>
+		<value><![CDATA[Regularni izraz: koristite $1, $2 ... u odredištu]]></value>
+	</definition>
+	<definition>
+		<key>text_match_type_query</key>
+		<value><![CDATA[Upit: zahtjev sadrži sve izvorne parametre]]></value>
+	</definition>
+	<definition>
+		<key>text_action_301</key>
+		<value><![CDATA[301 Trajno premješteno]]></value>
+	</definition>
+	<definition>
+		<key>text_action_302</key>
+		<value><![CDATA[302 Pronađeno (privremeno)]]></value>
+	</definition>
+	<definition>
+		<key>text_action_403</key>
+		<value><![CDATA[403 Zabranjeno]]></value>
+	</definition>
+	<definition>
+		<key>text_action_404</key>
+		<value><![CDATA[404 Nije pronađeno]]></value>
+	</definition>
+	<definition>
+		<key>text_action_410</key>
+		<value><![CDATA[410 Nema više]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_match_type</key>
+		<value><![CDATA[Vrsta podudaranja]]></value>
+	</definition>
+	<definition>
+		<key>entry_source</key>
+		<value><![CDATA[Izvor<span class="help">Izborno kada je postavljen Izvorni host (pravilo se tada primjenjuje na bilo koji URL). Putanja bez domene (/old-product), SEO ključna riječ (old-product), niz upita (rt=product/product&product_id=12) ili regularni izraz bez razdjelnika (^/old/(.*)$). Regularni izraz s escapiranim upitnikom provjerava se prema putanji s nizom upita: ^/old\?id=(\d+)</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_host</key>
+		<value><![CDATA[Izvorni host<span class="help">Domena HTTP referera (stranice s koje je posjetitelj došao) ili IP adresa posjetitelja. Ostavite prazno kako bi se pravilo primijenilo na bilo kojeg posjetitelja. Obavezno ako su Izvor i HTTP zaglavlja izvora prazni.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_source_http_headers</key>
+		<value><![CDATA[Izvorna HTTP zaglavlja<span class="help">Zaglavlja zahtjeva posjetitelja u HTTP formatu, jedno po retku: <i>User-Agent: Googlebot</i>. Pravilo se primjenjuje kada su SVA navedena zaglavlja prisutna u zahtjevu i sadrže zadani tekst (bez razlikovanja velikih i malih slova). Ako nema vrijednosti (<i>Accept-Language:</i>), provjerava se samo prisutnost zaglavlja.</span>]]></value>
+	</definition>
+	<definition>
+		<key>error_http_headers</key>
+		<value><![CDATA[Izvorna HTTP zaglavlja moraju biti u HTTP formatu „Naziv: vrijednost”, jedno zaglavlje po retku, ukupno najviše 2048 znakova!]]></value>
+	</definition>
+	<definition>
+		<key>entry_action</key>
+		<value><![CDATA[Radnja]]></value>
+	</definition>
+	<definition>
+		<key>entry_target</key>
+		<value><![CDATA[Odredište<span class="help">Relativni (/new-product) ili apsolutni (https://example.com/new-product) URL. Obavezno za 301 i 302.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_keep_query</key>
+		<value><![CDATA[Zadrži niz upita<span class="help">Dodaj izvorni niz upita ciljnom URL-u.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_priority</key>
+		<value><![CDATA[Prioritet<span class="help">Pravila se provjeravaju od niže prema višoj vrijednosti. Primjenjuje se prvo podudarno pravilo.</span>]]></value>
+	</definition>
+	<definition>
+		<key>entry_comment</key>
+		<value><![CDATA[Komentiraj]]></value>
+	</definition>
+	<definition>
+		<key>entry_hits</key>
+		<value><![CDATA[Pogoci]]></value>
+	</definition>
+	<definition>
+		<key>entry_last_hit</key>
+		<value><![CDATA[Posljednji pogodak]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Upozorenje: Nemate dopuštenje za izmjenu preusmjeravanja!]]></value>
+	</definition>
+	<definition>
+		<key>error_not_found</key>
+		<value><![CDATA[Preusmjeravanje nije pronađeno.]]></value>
+	</definition>
+	<definition>
+		<key>error_source</key>
+		<value><![CDATA[Ispunite Izvor, domaćina izvora ili HTTP zaglavlja izvora. Izvor ne smije sadržavati više od 2048 znakova!]]></value>
+	</definition>
+	<definition>
+		<key>error_regex</key>
+		<value><![CDATA[Izvor nije valjani regularni izraz!]]></value>
+	</definition>
+	<definition>
+		<key>error_query</key>
+		<value><![CDATA[Izvor mora biti niz upita, na primjer, rt=product/product&product_id=12]]></value>
+	</definition>
+	<definition>
+		<key>error_duplicate</key>
+		<value><![CDATA[Pravilo s istim izvorom, izvornim hostom i vrstom podudaranja već postoji.]]></value>
+	</definition>
+	<definition>
+		<key>error_match_type</key>
+		<value><![CDATA[Nepoznata vrsta podudaranja!]]></value>
+	</definition>
+	<definition>
+		<key>error_action</key>
+		<value><![CDATA[Nepoznata radnja!]]></value>
+	</definition>
+	<definition>
+		<key>error_target</key>
+		<value><![CDATA[Cilj je obavezan za 301 i 302 preusmjeravanja!]]></value>
+	</definition>
+	<definition>
+		<key>error_target_length</key>
+		<value><![CDATA[Cilj ne smije premašiti 2048 znakova!]]></value>
+	</definition>
+</definitions>

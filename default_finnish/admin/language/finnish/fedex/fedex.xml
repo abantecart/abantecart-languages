@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[Toimitus]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[Onnistui: Olet muokannut FEDEX-kuljetusta!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[FedEx API-avain:<br /><span class="help">Syötä valitun ympäristön API-avain.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[FedExin salainen avain:<br /><span class="help">Anna valitun ympäristön salainen avain.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[Tilinumero:<br /><span class="help">Anna sinulle määritetty FedEx-tilinumero. Pakollinen.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[Osoite:<br /><span class="help">Lähetys kadun osoitteesta.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[Kaupunki:<br /><span class="help">Lähetyskaupunki.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[Osavaltio:<br /><span class="help">Lähetys osavaltiosta tai provinssista (kaksi kirjainta). Pakollinen Yhdysvalloissa ja Kanadassa.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[Postinumero:<br /><span class="help">Lähettäjän postinumero.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[Maa:<br /><span class="help">Lähetysmaasta (kaksi kirjainta).</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[Tarjouksen tyyppi:<br /><span class="help">Tarjous asuin- tai kaupalliseen toimitukseen.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[Asuin- tai liikekäyttöön tarkoitettu]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[Kaupallinen]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[Lisämaksut:<br /><span class="help">FedEx-tarjoukseen lisättävä lisämaksu.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FEDEX First Overnight]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX Priority Overnight]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX-tavallinen yön yli]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FEDEX 2. päivän toimitus]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[FEDEX Express Saver]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[FEDEX-maakuljetus / kotiinkuljetus]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[Varoitus: Sinulla ei ole oikeuksia muokata FEDEX-toimitusta!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[Luo projekti, jolla on käyttöoikeus Rates and Transit Times API -rajapintaan <a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">FedEx Developer Portalissa</a>. Käytä valitun testi- tai tuotantoympäristön API-avainta, salausavainta ja tilinumeroa. Katso vaiheittaiset määritysohjeet laajennuksen ohjeesta.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[Testitila:<br /><span class="help">Käytetäänkö oikeaa vai testimaksupalvelimen palvelinta?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[Kyllä]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[Ei]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[Testaa yhteytesi:<span class="help">Voit testata, ovatko syöttämäsi API-tunnistetiedot oikein.</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[Testi]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[Yhteys onnistui, ja API-tunnistetiedot on määritetty oikein.]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[Virhe! Tarkista, onko laajennus käytössä.]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[Veroluokka:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- Ei mitään ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[Sijainti:<br /><span class="help">Näytä FedEx vain valitusta sijainnista tuleville osoitteille.</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[Kaikki sijainnit]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[Lajittelujärjestys:]]></value>
+	</definition>
+</definitions>

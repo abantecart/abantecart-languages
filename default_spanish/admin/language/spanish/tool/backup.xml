@@ -49,6 +49,14 @@
 		<value><![CDATA[Atención: No tiene permisos para acceder a las copias de seguridad!]]></value>
 	</definition>
 	<definition>
+		<key>error_permission_restore</key>
+		<value><![CDATA[Advertencia: ¡Solo los usuarios del grupo de administradores principales pueden restaurar la base de datos desde un archivo SQL!]]></value>
+	</definition>
+	<definition>
+		<key>error_sql_restore</key>
+		<value><![CDATA[Advertencia: El archivo SQL contiene instrucciones prohibidas o no compatibles. No se restauró nada. Solo se aceptan volcados con la estructura y los datos de las tablas (copia de seguridad de AbanteCart, mysqldump, phpMyAdmin). Detalles:]]></value>
+	</definition>
+	<definition>
 		<key>error_nothing_to_do</key>
 		<value><![CDATA[Advertencia: Por favor, establece lo que desea hacer copia de seguridad o de importación!]]></value>
 	</definition>

@@ -94,7 +94,7 @@
 	</definition>
 	<definition>
 		<key>text_no_results</key>
-		<value><![CDATA[Sin resultados!]]></value>
+		<value><![CDATA[Nenhum resultado foi encontrado.]]></value>
 	</definition>
 	<definition>
 		<key>text_separator</key>
@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Limpiar registro]]></value>
+		<value><![CDATA[Limpar]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -362,7 +362,7 @@
 	</definition>
 	<definition>
 		<key>error_upload_7</key>
-		<value><![CDATA[Atención: Error al escribir archivo en el disco!]]></value>
+		<value><![CDATA[Aviso: Falha ao gravar o arquivo no disco!]]></value>
 	</definition>
 	<definition>
 		<key>error_upload_8</key>
@@ -498,7 +498,7 @@
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Haga clic en la imagen para cambiarla]]></value>
+		<value><![CDATA[Clique na imagem para alterá-la]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -510,7 +510,7 @@
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Por favor, confirmar la eliminación]]></value>
+		<value><![CDATA[Por favor, confirme a exclusão]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -554,7 +554,11 @@
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Haga clic aquí para ver archivo]]></value>
+		<value><![CDATA[Clique para procurar o arquivo]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Arquivo "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB (consulte as diretivas PHP upload_max_filesize e post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -566,7 +570,7 @@
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[Clave SEO <a target="_blank" href="%s">"%s"</a> ya existe!]]></value>
+		<value><![CDATA[A palavra-chave de SEO <a target="_blank" href="%s">"%s"</a> já existe!]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -654,7 +658,7 @@
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Tipo comienzo del nombre para buscar y seleccionar]]></value>
+		<value><![CDATA[Comece a digitar (nome, modelo, SKU, etc.) para pesquisar e selecionar o resultado]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -682,11 +686,11 @@
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Copia y pega este en su código HTML que desea vender]]></value>
+		<value><![CDATA[Copie e cole isto no seu código HTML onde deseja vender]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Copie y pegue esta URL en su otro sitio donde le gustaría vender]]></value>
+		<value><![CDATA[Copie e cole este URL em outro site onde você gostaria de vender]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -770,7 +774,7 @@
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Las siguientes extensiones <br/> %s <br/> incluyen páginas o diseños que no están presentes en la plantilla seleccionada. Para incluir funciones de estas extensiones, deberá reinstalar las extensiones después de habilitar la nueva plantilla. Si la reinstalación no ayuda, comuníquese con los desarrolladores originales de las extensiones anteriores para obtener ayuda.]]></value>
+		<value><![CDATA[As seguintes extensões <br> %s <br> incluem páginas ou layouts que não estão presentes no modelo selecionado. Para incluir recursos dessas extensões, será necessário reinstalá-las após ativar um novo modelo. Se a reinstalação não ajudar, entre em contato com os desenvolvedores originais das extensões acima para obter ajuda.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -793,7 +797,23 @@
 		<value><![CDATA[-Seleccionar marca-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Selecionar fornecedor-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Avançado]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[SEO]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[Aliases de URL]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Redirecionamentos]]></value>
 	</definition>
 </definitions>

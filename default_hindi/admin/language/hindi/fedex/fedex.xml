@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+	<definition>
+		<key>fedex_name</key>
+		<value><![CDATA[FEDEX]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping</key>
+		<value><![CDATA[शिपिंग]]></value>
+	</definition>
+	<definition>
+		<key>text_success</key>
+		<value><![CDATA[सफलता: आपने शिपिंग FEDEX में बदलाव किया है!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_key</key>
+		<value><![CDATA[FedEx API कुंजी:<br /><span class="help">चयनित वातावरण के लिए API कुंजी दर्ज करें।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_password</key>
+		<value><![CDATA[FedEx गुप्त कुंजी:<br /><span class="help">चयनित वातावरण के लिए गुप्त कुंजी दर्ज करें।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_account</key>
+		<value><![CDATA[खाता संख्या:<br /><span class="help">आपको दिया गया FedEx खाता नंबर दर्ज करें, आवश्यक।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_address</key>
+		<value><![CDATA[पता:<br /><span class="help">सड़क का पता जहाँ से सामान भेजा जाएगा।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_city</key>
+		<value><![CDATA[शहर:<br /><span class="help">शहर से शिपिंग।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_state</key>
+		<value><![CDATA[राज्य:<br /><span class="help">राज्य या प्रांत से शिपिंग (दो अक्षर)। अमेरिका और कनाडा के लिए आवश्यक।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_zip</key>
+		<value><![CDATA[ज़िप/डाक कोड:<br /><span class="help">ज़िप-कोड से शिपिंग।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_country</key>
+		<value><![CDATA[देश:<br /><span class="help">देश से शिपिंग (दो अक्षर)।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type</key>
+		<value><![CDATA[कोटेशन प्रकार:<br /><span class="help">आवासीय या वाणिज्यिक डिलीवरी के लिए कोटेशन।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_residential</key>
+		<value><![CDATA[आवासीय]]></value>
+	</definition>
+	<definition>
+		<key>fedex_quote_type_commercial</key>
+		<value><![CDATA[वाणिज्यिक]]></value>
+	</definition>
+	<definition>
+		<key>fedex_add_chrg</key>
+		<value><![CDATA[अतिरिक्त शुल्क:<br /><span class="help">FedEx कोटेशन पर लगाया गया अतिरिक्त शुल्क।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_01</key>
+		<value><![CDATA[FedEx फर्स्ट ओवरनाइट]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_02</key>
+		<value><![CDATA[FEDEX प्राथमिकता ओवरनाइट]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_03</key>
+		<value><![CDATA[FEDEX मानक रात्रि में]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_04</key>
+		<value><![CDATA[FedEx दूसरे दिन]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_05</key>
+		<value><![CDATA[फेडएक्स एक्सप्रेस सेवर]]></value>
+	</definition>
+	<definition>
+		<key>fedex_fedex_us_06</key>
+		<value><![CDATA[फ़ेडेक्स ग्राउंड / होम डिलीवरी]]></value>
+	</definition>
+	<definition>
+		<key>error_permission</key>
+		<value><![CDATA[चेतावनी: आपको FEDEX शिपिंग में बदलाव करने की अनुमति नहीं है!]]></value>
+	</definition>
+	<definition>
+		<key>fedex_note</key>
+		<value><![CDATA[<a href="https://developer.fedex.com/" target="_blank" rel="noopener noreferrer">FedEx Developer Portal</a> में Rates and Transit Times API का ऐक्सेस लेकर एक प्रोजेक्ट बनाएँ। चुने गए sandbox या production environment के लिए API key, secret key और account number का उपयोग करें। चरण-दर-चरण सेटअप के लिए एक्सटेंशन की सहायता देखें।]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test</key>
+		<value><![CDATA[परीक्षण मोड:<br /><span class="help">लाइव या परीक्षण गेटवे सर्वर का उपयोग करें?</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_1</key>
+		<value><![CDATA[हाँ]]></value>
+	</definition>
+	<definition>
+		<key>fedex_test_0</key>
+		<value><![CDATA[नहीं]]></value>
+	</definition>
+	<definition>
+		<key>text_test_connection</key>
+		<value><![CDATA[अपने कनेक्शन की जाँच करें:<span class="help">आप जाँच सकते हैं कि आपके द्वारा दर्ज किए गए API क्रेडेंशियल सही हैं या नहीं।</span>]]></value>
+	</definition>
+	<definition>
+		<key>text_test</key>
+		<value><![CDATA[परीक्षण]]></value>
+	</definition>
+	<definition>
+		<key>text_connection_success</key>
+		<value><![CDATA[कनेक्शन सफल है और API क्रेडेंशियल सही तरीके से कॉन्फ़िगर किए गए हैं।]]></value>
+	</definition>
+	<definition>
+		<key>error_turn_extension_on</key>
+		<value><![CDATA[त्रुटि! कृपया जाँचें कि एक्सटेंशन चालू है या नहीं।]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id</key>
+		<value><![CDATA[कर वर्ग:]]></value>
+	</definition>
+	<definition>
+		<key>fedex_tax_class_id_0</key>
+		<value><![CDATA[--- कोई नहीं ---]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id</key>
+		<value><![CDATA[स्थान:<br /><span class="help">FedEx केवल चुने गए स्थान के पतों के लिए दिखाएँ।</span>]]></value>
+	</definition>
+	<definition>
+		<key>fedex_location_id_0</key>
+		<value><![CDATA[सभी स्थान]]></value>
+	</definition>
+	<definition>
+		<key>fedex_sort_order</key>
+		<value><![CDATA[क्रमबद्ध करने का क्रम:]]></value>
+	</definition>
+</definitions>

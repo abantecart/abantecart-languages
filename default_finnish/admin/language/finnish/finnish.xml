@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[Tyhjennä loki]]></value>
+		<value><![CDATA[Tyhjennä]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -499,7 +499,7 @@ Poista linkki]]></value>
 	</definition>
 	<definition>
 		<key>text_click_to_change</key>
-		<value><![CDATA[Napsauta kuvaa vaihtaaksesi sen]]></value>
+		<value><![CDATA[Vaihda kuvaa napsauttamalla sitä]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_list</key>
@@ -511,7 +511,7 @@ Poista linkki]]></value>
 	</definition>
 	<definition>
 		<key>text_delete_confirm</key>
-		<value><![CDATA[Ole hyvä ja vahvista poisto]]></value>
+		<value><![CDATA[Vahvista poisto]]></value>
 	</definition>
 	<definition>
 		<key>text_save_edit</key>
@@ -555,7 +555,11 @@ Poista linkki]]></value>
 	</definition>
 	<definition>
 		<key>text_click_browse_file</key>
-		<value><![CDATA[Klikkaa valitaksesi tiedoston]]></value>
+		<value><![CDATA[Napsauta selataksesi tiedostoa]]></value>
+	</definition>
+	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[Tiedosto "{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} kt (katso PHP-direktiivit upload_max_filesize ja post_max_size).]]></value>
 	</definition>
 	<definition>
 		<key>text_browse</key>
@@ -655,7 +659,7 @@ Poista linkki]]></value>
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[Aloita kirjoittaminen (nimi, malli, sku jne.) löytääksesi ja valitaksesi tuloksen]]></value>
+		<value><![CDATA[Aloita kirjoittaminen (nimi, malli, SKU jne.) etsiäksesi ja valitaksesi tuloksen]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -683,11 +687,11 @@ Poista linkki]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[Kopioi ja liitä tämä HTML-koodiisi siihen kohtaan, jossa haluat myydä.]]></value>
+		<value><![CDATA[Kopioi ja liitä tämä HTML-koodiisi kohtaan, jossa haluat myydä.]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[Kopioi ja liitä tämä URL-osoite toiselle sivustolle, jossa haluat myydä.]]></value>
+		<value><![CDATA[Kopioi ja liitä tämä URL toiselle sivustollesi, jolla haluat myydä]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -771,7 +775,7 @@ Poista linkki]]></value>
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[Seuraavat laajennukset <br> %s <br> sisältävät sivuja tai asetteluja, joita valitussa mallissa ei ole. Jos haluat sisällyttää näiden laajennusten ominaisuuksia, sinun on asennettava laajennukset uudelleen sen jälkeen, kun olet ottanut käyttöön uuden mallin. Jos uudelleenasennus ei auta, ota yhteyttä edellä mainittujen laajennusten alkuperäisiin kehittäjiin saadaksesi apua.]]></value>
+		<value><![CDATA[Seuraavat laajennukset <br> %s <br> sisältävät sivuja tai asetteluja, joita ei ole valitussa mallipohjassa. Jos haluat ottaa käyttöön näiden laajennusten ominaisuudet, sinun on asennettava laajennukset uudelleen uuden mallipohjan käyttöönoton jälkeen. Jos uudelleenasennus ei auta, pyydä apua yllä mainittujen laajennusten alkuperäisiltä kehittäjiltä.]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -794,7 +798,23 @@ Poista linkki]]></value>
 		<value><![CDATA[-Valitse merkki-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-Valitse toimittaja-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[Edistynyt]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[Hakukoneoptimointi]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL-aliakset]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[Uudelleenohjaukset]]></value>
 	</definition>
 </definitions>

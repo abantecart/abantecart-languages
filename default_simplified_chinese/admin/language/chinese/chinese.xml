@@ -142,7 +142,7 @@
 	</definition>
 	<definition>
 		<key>button_clear</key>
-		<value><![CDATA[清除日志]]></value>
+		<value><![CDATA[清除]]></value>
 	</definition>
 	<definition>
 		<key>button_close</key>
@@ -557,6 +557,10 @@
 		<value><![CDATA[点击以浏览文件]]></value>
 	</definition>
 	<definition>
+		<key>error_upload_max_file_size</key>
+		<value><![CDATA[文件“{name}" ({size} KB) exceeds maximum allowed upload size of {maxSize} KB（请参阅 PHP 指令 upload_max_filesize 和 post_max_size）。]]></value>
+	</definition>
+	<definition>
 		<key>text_browse</key>
 		<value><![CDATA[浏览]]></value>
 	</definition>
@@ -566,7 +570,7 @@
 	</definition>
 	<definition>
 		<key>error_seo_keyword</key>
-		<value><![CDATA[SEO关键字 <a target="_blank" href="%s">"%s"</a> 已经存在！]]></value>
+		<value><![CDATA[SEO 关键词 <a target="_blank" href="%s">"%s"</a> 已存在！]]></value>
 	</definition>
 	<definition>
 		<key>column_update_date</key>
@@ -654,7 +658,7 @@
 	</definition>
 	<definition>
 		<key>text_select_from_lookup</key>
-		<value><![CDATA[开始输入以查找并选择结果]]></value>
+		<value><![CDATA[开始输入（名称、型号、SKU 等）以查找并选择结果]]></value>
 	</definition>
 	<definition>
 		<key>text_continue_typing</key>
@@ -682,11 +686,11 @@
 	</definition>
 	<definition>
 		<key>text_copy_embed_code</key>
-		<value><![CDATA[将此复制并粘贴到您想销售的 HTML 代码中]]></value>
+		<value><![CDATA[将此内容复制并粘贴到您想要销售商品的 HTML 代码中。]]></value>
 	</definition>
 	<definition>
 		<key>text_copy_embed_url</key>
-		<value><![CDATA[将此 URL 复制并粘贴到您想要销售的另一个站点上。]]></value>
+		<value><![CDATA[复制并粘贴此 URL 到您希望销售商品的另一个网站上]]></value>
 	</definition>
 	<definition>
 		<key>button_retry</key>
@@ -770,7 +774,7 @@
 	</definition>
 	<definition>
 		<key>warning_extensions_with_layouts</key>
-		<value><![CDATA[以下扩展 <br> %s <br> 包含所选模板中不存在的页面或布局。若要包含这些扩展中的功能，您需要在启用新模板后重新安装扩展。如果重新安装无效，请联系上述扩展的原始开发者寻求帮助。]]></value>
+		<value><![CDATA[以下扩展 <br> %s <br> 包含所选模板中不存在的页面或布局。若要使用这些扩展的功能，启用新模板后需要重新安装这些扩展。如果重新安装仍无法解决问题，请联系上述扩展的原始开发者寻求帮助。]]></value>
 	</definition>
 	<definition>
 		<key>column_sku</key>
@@ -793,7 +797,23 @@
 		<value><![CDATA[-选择品牌-]]></value>
 	</definition>
 	<definition>
+		<key>text_select_supplier</key>
+		<value><![CDATA[-选择供应商-]]></value>
+	</definition>
+	<definition>
 		<key>text_advanced_settings</key>
 		<value><![CDATA[高级]]></value>
+	</definition>
+	<definition>
+		<key>text_seo</key>
+		<value><![CDATA[搜索引擎优化]]></value>
+	</definition>
+	<definition>
+		<key>text_seo_url</key>
+		<value><![CDATA[URL 别名]]></value>
+	</definition>
+	<definition>
+		<key>text_redirect</key>
+		<value><![CDATA[重定向]]></value>
 	</definition>
 </definitions>
